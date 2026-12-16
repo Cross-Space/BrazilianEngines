@@ -6,7 +6,7 @@
 
 BrazilianEngines brings engines inspired by Brazil's space program, combining historical designs with fictional creations that celebrate Brazil's aerospace potential. This is a version in development that seeks to honor the legacy of the national space program and, in particular, the 21 heroes of Alcântara.
 
-This mod is designed to work with *Realism Overhaul* and *Real Solar System*, offering a realistic space exploration experience in KSP.
+This mod is designed to work with *Realism Overhaul* and *Real Solar System*, offering a realistic space exploration experience in KSP. It is a real-scale RO/RP-1 mod: it is not balanced or supported for stock KSP (without RO/RP-1 the parts load, but oversized and without stock plumes/sound).
 
 ## Features
 

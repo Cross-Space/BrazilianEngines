@@ -24,6 +24,10 @@ carenagem), S50SL/S50Vac e a cápsula SARA.
 
 Compatibilidade opcional: RSMP (patches em `Compatibility/RSMP/`).
 
+É um mod RO/RP-1 em escala real: não é balanceado nem suportado para
+KSP stock (sem RO/RP-1 as peças carregam, mas desproporcionais e sem
+pluma/som stock).
+
 ## Licença
 
 MIT — ver `LICENSE`.
