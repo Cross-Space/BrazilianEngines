@@ -5,7 +5,8 @@ All notable changes to BrazilianEngines will be documented in this file.
 ## v1.4.0 - 2026-12-16
 
 ### ✨ Features
-- ML-BR completo: motores Nauru N04/N09/N90 com modelos próprios, aviônicos dos três estágios (com `massLimit` de controle RP-1), adaptadores/interstages e saia da base
+- ML-BR completo: motores Nauru N04/N09/N90 com modelos próprios, aviônicos dos três estágios (com `massLimit` de controle RP-1), adaptadores/interstages, saia da base e carenagem com base (peça única desacoplável)
+- Variantes históricas de textura: S30 (VS-30 laranja, Sonda III, Sonda IV voo e exposição, VSB-30, VS-30 V15 e verde-escuro) e S20 (azul/branco da foto e branco/vermelho de réplica); variante branca hipotética do S50 SL e do S50 Vac
 - Overhaul dos S50: novos modelos S50 SL e S50 Vac com materiais por textura (carbono, proteção térmica, branco fosco e metal), variante S50+ de 550 kN
 - Motores líquidos L5, L15 e L75 e família Arion com configs RO/RP-1
 - Localização pt-BR/en-us ligada aos títulos e descrições das peças

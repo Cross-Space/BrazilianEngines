@@ -20,7 +20,7 @@ This mod is designed to work with *Realism Overhaul* and *Real Solar System*, of
 
 #### ML-BR Program
 - **N04, N09, N90** - Nauru solid motors with custom 3D models
-- Avionics rings for the three stages, interstage adapters and base skirt
+- Avionics rings for the three stages, interstage adapters, base skirt and payload fairing with base
 
 #### Liquid Engines
 - **L5, L15, L75** - Brazilian liquid engines in development at IAE
@@ -55,7 +55,8 @@ To use BrazilianEngines, you need the following mods installed:
 This is an actively developed project. Version 1.4.0 includes:
 
 - ✅ S-series solid engines with custom 3D models
-- ✅ Complete ML-BR (motors, avionics, adapters and skirt)
+- ✅ Complete ML-BR (motors, avionics, adapters, skirt and fairing)
+- ✅ Historical texture variants (S30, S20) and hypothetical white S50 variant
 - ✅ S50 SL / S50 Vac overhaul with new models
 - ✅ Liquid engines L5, L15, L75 and the Arion family
 - ✅ Full RP-1 integration (tech tree, TestFlight, EntryCost)
