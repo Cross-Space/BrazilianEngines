@@ -17,6 +17,10 @@ Implemented and documented (moved out of the reserved list below):
 - ML-BR fairing (BRA-MLBR-Fairing + BRA-MLBR-Fairing-Base) - implemented
   16/12/2026 with own models; single-piece jettisonable fairing (not SAF
   slices), RP-1 TechTree/EntryCost entries in solids2009
+- VLM-1 structure (BRA-VLM-Fairing-Base + BRA-VLM-Fairing-4m/5m +
+  BRA-VLM-Interstage) - implemented 16/12/2026 with own models;
+  single-piece jettisonable fairings (not SAF slices), interstage stays
+  with the upper stage, RP-1 TechTree/EntryCost entries in solids2009
 - Historical texture variants: S30 (VS-30 orange, Sonda III, Sonda IV flight
   and exhibition, VSB-30, VS-30 V15, VS-30 dark green) and S20 (blue/white
   photo scheme, white/red replica); S50SL/S50Vac hypothetical white variant
