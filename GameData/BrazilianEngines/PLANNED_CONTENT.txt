@@ -8,19 +8,23 @@ Implemented and documented (moved out of the reserved list below):
 - BRA-S50SL / BRA-S50Vac - finalized; previous patch mistakenly targeted a
   nonexistent "BRA-S50", fixed to target the real part names
 - BRA-Arion_Early / BRA-Arion_Mid / BRA-Arion_Advanced - finalized with
-  provisional tech placement (reusing orbitalRocketry2009); revisit once the
-  live RP-1 tech tree is checked for dedicated liquid-engine-family nodes
-- BRA-L5 (L5 Series) - real IAE engine (2003-2005), implemented with base
-  TechRequired/cost/entryCost; no TechTreeUnified.cfg/TESTFLIGHT.cfg RP-1
-  entries yet
-- BRA-L15 (L15 Series) - real IAE engine (2008), same status as L5 above
+  tech placement in orbitalRocketry2009
+- BRA-L5 (L5 Series) - real IAE engine (2003-2005), implemented; RP-1 TechTree (orbitalRocketry1998)/TestFlight/EntryCost entries
+- BRA-L15 (L15 Series) - real IAE engine (2008), RP-1 TechTree (orbitalRocketry2004)/TestFlight/EntryCost entries
+- BRA-L75 (L75 Series) - implemented (ethanol variant, Isp ~315 s); RP-1 TechTree (orbitalRocketry1998)/TestFlight/EntryCost entries
+- ML-BR parts (BRA-N04/N09/N90 + avionics/adapters/skirt) - implemented with
+  own models; RP-1 TechTree/EntryCost entries added 15/12/2026
+- BRA-S50 (legacy, borrowed ROEngines Castor 120 model) - RETIRED 15/12/2026:
+  hidden (category = none) only so existing saves/crafts do not break;
+  use BRA-S50SL / BRA-S50Vac
+- Arion family models are borrowed ROEngines internal assets - hard
+  dependency on ROEngines, to be declared in CKAN/README
 
 The following IDs are reserved for future part implementations and are not
 loaded by the active ModuleManager configuration:
 
 - BRA-L5K
 - BRA-L25
-- BRA-L75
 - BRA-L75E
 - BRA-L75-H (experimental hydrogen variant)
 

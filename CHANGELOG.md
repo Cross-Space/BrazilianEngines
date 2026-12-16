@@ -2,6 +2,30 @@
 
 All notable changes to BrazilianEngines will be documented in this file.
 
+## v1.4.0 - 2026-12-16
+
+### ✨ Features
+- ML-BR completo: motores Nauru N04/N09/N90 com modelos próprios, aviônicos dos três estágios (com `massLimit` de controle RP-1), adaptadores/interstages e saia da base
+- Overhaul dos S50: novos modelos S50 SL e S50 Vac com materiais por textura (carbono, proteção térmica, branco fosco e metal), variante S50+ de 550 kN
+- Motores líquidos L5, L15 e L75 e família Arion com configs RO/RP-1
+- Localização pt-BR/en-us ligada aos títulos e descrições das peças
+
+### 🔧 Improvements
+- Colliders segmentados convexos nas peças vazadas e simplificados nas sólidas (o furo dos anéis/aviônicos agora é acessível)
+- Plumas ROWaterfall por estágio: híbrida com glow nos estágios atmosféricos, vácuo com glow nos superiores
+- Auditoria de consistência: fonte única de Waterfall, cobertura completa de TechTree/TestFlight/EntryCost, empuxo/Isp/rated alinhados entre stock, RealFuels e TestFlight, thrust curves renormalizadas
+- Flags reorganizadas: mantidas as do programa espacial brasileiro e as dos países latino-americanos (bandeiras em alta resolução do Wikimedia Commons, domínio público, incluindo América Central, Caribe, Guianas e CONAE/CNIE); demais flags descartadas e nomes de arquivo padronizados
+- README e LICENSE dentro do pacote; `.version` atualizado para 1.4.0
+
+### 📦 Assets
+- BrazilianEngines-v1.4.0.zip
+
+### 📥 Installation
+1. Download the asset from this release.
+2. Extract it into your KSP folder (it contains `GameData/BrazilianEngines`).
+3. Ensure all dependencies are installed: ModuleManager, Realism Overhaul, ROEngines, Real Solar System, Waterfall and RealPlume.
+
+---
 ## v1.2.0 - "Programa Sonda" - 2026-09-07
 
 ### ✨ Features

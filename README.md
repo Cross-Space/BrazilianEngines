@@ -18,9 +18,16 @@ This mod is designed to work with *Realism Overhaul* and *Real Solar System*, of
 - **S30, S31, S33** - Second generation engines
 - **S40, S43, S44** - Third generation engines (VLS-1)
 
-#### Future Engines (In Development)
-- Liquid Engines: L5, L15, L75
-- MLBR Program: N04, N09, N90 and Arion liquid engine
+#### ML-BR Program
+- **N04, N09, N90** - Nauru solid motors with custom 3D models
+- Avionics rings for the three stages, interstage adapters and base skirt
+
+#### Liquid Engines
+- **L5, L15, L75** - Brazilian liquid engines in development at IAE
+- **Arion** family (Early/Mid/Advanced)
+
+#### S50
+- **S50 SL / S50 Vac** - VLM-1 first-stage motor, sea-level and vacuum versions, plus the S50+ 550 kN variant
 
 ### 3D Models
 - Custom 3D models for all S-series engines
@@ -33,6 +40,8 @@ To use BrazilianEngines, you need the following mods installed:
 - **ROEngines** - Provides base models and reference configurations
 - **Realism Overhaul** - Adds realism to KSP
 - **Real Solar System** - Realistic solar system
+- **ModuleManager** - Config patches
+- **Waterfall** and **RealPlume** - Engine plumes
 
 ## Installation
 
@@ -43,13 +52,14 @@ To use BrazilianEngines, you need the following mods installed:
 
 ## Current Status
 
-This is an actively developed project. Version 1.2.0+ includes:
+This is an actively developed project. Version 1.4.0 includes:
 
 - ✅ S-series solid engines with custom 3D models
-- ✅ Integration with RSS CommNet (Sites_RSS.cfg)
-- ⏳ Full integration with RP-1 technology tree
-- ⏳ Brazilian liquid engines (L5, L15, L75)
-- ⏳ 3D models for all engines
+- ✅ Complete ML-BR (motors, avionics, adapters and skirt)
+- ✅ S50 SL / S50 Vac overhaul with new models
+- ✅ Liquid engines L5, L15, L75 and the Arion family
+- ✅ Full RP-1 integration (tech tree, TestFlight, EntryCost)
+- ✅ ROWaterfall plumes per stage and pt-BR/en-us localization
 
 We are working to improve the mod with more accurate descriptions, complete history of Brazilian space programs, and additional resources based on real projects.
 
