@@ -24,7 +24,6 @@ GameData/BrazilianEngines/
 ├── 📁 Localization/             # Multi-language support
 │   ├── en-us.cfg               # English (US) localization
 │   └── pt-br.cfg               # Portuguese (Brazil) localization
-│   └── LOCALIZATION_README.txt  # Localization guide
 │
 ├── 📁 Parts/                    # Engine part definitions
 │   ├── 📁 Engines/
