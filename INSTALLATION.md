@@ -1,204 +1,119 @@
-# BrazilianEngines v1.2.0 "Programa Sonda" - Installation Guide
+# BrazilianEngines — Installation Guide
 
-## Quick Start
+Version 1.4.0. BrazilianEngines runs in two modes; pick the one that
+matches your installation. **ModuleManager is the only hard dependency**
+in both modes — it applies the patches that switch the mod between them.
 
-### Requirements
+## Mode 1 — Balanced stock (Kerbol)
 
-**Minimum:**
-- Kerbal Space Program 1.8.0+
+For a stock Kerbol-system game, without Realism Overhaul.
+
+**Required:**
+- Kerbal Space Program (1.12.x; `.version` declares 1.12, minimum 1.8)
+- ModuleManager
+
+**How it works:** without Realism Overhaul, `Patches/StockBalance.cfg`
+rebalances thrust, propellant, dry mass, Isp, costs and career placement
+for the Kerbol system and adds stock plumes/sounds. The real-scale values
+used by RO/RP-1 are not touched. The Arion family stays hidden in this
+mode because its models come from ROEngines.
+
+**Not tested / not promised:** without ModuleManager there is no
+rebalance patch, so a pure-stock install without it loads the parts at
+real-scale values, oversized and without plume/sound. Install
+ModuleManager for the balanced stock mode. The stock balance is a first
+pass and may still be tuned after playtesting.
+
+## Mode 2 — Realistic (RO/RP-1, recommended)
+
+The mode the mod was designed for: real scale, real propellants, RP-1
+career integration.
+
+**Required:**
+- Kerbal Space Program (1.12.x)
+- ModuleManager
 - Realism Overhaul
-- ROEngines
-- Real Solar System (RSS)
+- Real Solar System
+- ROEngines (provides the Arion family models)
 
 **Recommended:**
-- RP-1 (Career mode integration)
-- Waterfall/ROWaterfall (Visual effects)
-- Real Fuels (Propellant management)
-- Module Manager (Configuration patching)
+- RP-1 (tech tree, entry costs, avionics mass limits)
+- RealFuels and TestFlight (engine configs and reliability)
+- Waterfall + RealPlume (ROWaterfall plumes)
+- RSMP (optional plume compatibility, patches in `Compatibility/RSMP/`)
 
-### Installation Steps
+With Realism Overhaul installed, the stock-balance patch stays inert and
+the parts run at real scale with the RP-1 tech tree, TestFlight data and
+ROWaterfall plumes.
 
-1. **Download the mod**
-   - Visit [Releases page](https://github.com/Cross-Space/BrazilianEngines/releases)
-   - Download `brazilianengines-v1.2.0.zip`
+## Installation steps
 
-2. **Extract to GameData**
-   - Extract the `.zip` file
-   - Copy `BrazilianEngines` folder to `KSP/GameData/`
-   - Result: `KSP/GameData/BrazilianEngines/`
+1. Download `BrazilianEngines-v1.4.0.zip` from the
+   [releases page](https://github.com/Cross-Space/BrazilianEngines/releases)
+   (or install via CKAN once the NetKAN entry is live).
+2. Extract it into your KSP folder. The zip contains
+   `GameData/BrazilianEngines/`, so the result is
+   `KSP/GameData/BrazilianEngines/`.
+3. Make sure ModuleManager is installed, plus the realistic-mode mods
+   above if you chose Mode 2.
+4. Launch KSP and check the parts appear in the VAB/SPH (search `BRA-`
+   or the engine name, e.g. `S30`, `N90`, `S50`).
 
-3. **Verify Dependencies**
-   - Ensure ROEngines is installed
-   - Ensure Realism Overhaul is installed
-   - Ensure Real Solar System is installed
-
-4. **Launch KSP**
-   - Start the game
-   - Select your save (recommended: RSS+RP-1 mode)
-   - Verify Brazilian engines appear in VAB/SPH
-
-## Directory Verification
-
-After installation, your structure should look like:
+## Directory verification
 
 ```
 KSP/
 └── GameData/
     ├── BrazilianEngines/
+    │   ├── .version
     │   ├── Localization/
     │   ├── Parts/
+    │   ├── Patches/
     │   ├── Flags/
-    │   ├── TechTree.cfg
-    │   ├── Waterfall.cfg
     │   └── ...
-    ├── ROEngines/
-    ├── RealismOverhaul/
-    ├── RealSolarSystem/
-    └── ...
+    ├── ModuleManager.dll (or ModuleManager folder)
+    └── ... (RealismOverhaul/, ROEngines/, RealSolarSystem/ in Mode 2)
 ```
 
-## Configuration
+## Localization
 
-### Language Selection
-
-BrazilianEngines automatically detects your KSP language:
-
-**English:** Strings from `Localization/en-us.cfg`
-**Portuguese (Brazil):** Strings from `Localization/pt-br.cfg`
-
-To change manually:
-- Edit `KSP/settings.cfg`
-- Find `LANGUAGE = English` section
-- Change to preferred language
-
-### RP-1 Integration
-
-BrazilianEngines fully supports RP-1:
-
-- Engines appear in correct tech tree nodes
-- Entry costs and unlock requirements apply
-- TestFlight reliability data included
-- Historical availability dates respected
-
-**Optional:** Customize entry costs by editing:
-```
-GameData/BrazilianEngines/ENTRYCOST.cfg
-```
-
-### Waterfall Effects
-
-If Waterfall is installed, visual effects automatically apply.
-
-**Disable Waterfall effects:**
-- Rename `GameData/BrazilianEngines/WaterfallUnified.cfg` to `.DISABLED`
-- Restart KSP
-
-**Customize effects:**
-- Edit `GameData/BrazilianEngines/WaterfallUnified.cfg`
-- Modify scale, position, or template values
-- Restart KSP to see changes
+Part titles and descriptions are localized in English (`en-us`) and
+Brazilian Portuguese (`pt-br`) and follow your KSP language setting.
 
 ## Troubleshooting
 
-### Engines Not Appearing
+**Parts not appearing**
+- Check the folder is exactly `GameData/BrazilianEngines/` (not nested
+  twice) and ModuleManager is installed.
+- In an RP-1 career, parts appear only after their tech node is
+  researched and the entry cost is paid; check the sandbox first to
+  separate package problems from career progression.
+- After updating the mod in place, deleting `PartDatabase.cfg` and the
+  ModuleManager cache in `GameData/` forces a clean rebuild.
 
-**Check:**
-1. Folder structure is correct
-2. All dependencies installed and up-to-date
-3. No mod conflicts (check debug output)
-4. Module Manager processed configs correctly
+**No plume/sound in stock mode**
+- The balanced stock mode needs ModuleManager; without it the parts load
+  at real-scale values with no plume/sound (see Mode 1).
 
-**Debug:**
-```bash
-# Check KSP logs
-KSP/KSP_Data/output_log.txt
-```
-Look for errors related to BrazilianEngines
+**Arion engines missing**
+- The Arion family uses ROEngines models and is hidden without ROEngines,
+  by design, in both modes.
 
-### Localization Issues
-
-**Strings appear as #autoLOC_BEng_... ?**
-- Module Manager may not have processed configs
-- Try installing Module Manager
-- Check that localization files exist in `Localization/` folder
-
-**Portuguese not appearing?**
-- Verify `pt-br.cfg` exists
-- Check KSP language is set to Portuguese
-- Verify no file naming errors
-
-### Performance Issues
-
-**If experiencing lag/stuttering:**
-1. Disable Waterfall effects (see above)
-2. Reduce texture quality (optional)
-3. Check for mod conflicts
-4. Update to latest KSP version
-
-### Compatibility Issues
-
-**With RP-1:**
-- Ensure RP-1 is loaded AFTER BrazilianEngines
-- Check tech tree patch loads correctly
-- Verify no duplicate engine definitions
-
-**With other mods:**
-- Check for conflicting part names (BRA-*)
-- Load order: BrazilianEngines → RO → RP-1
-- See COMPATIBILITY.md for details
+**Logs**
+- `KSP/KSP.log` — search for `BrazilianEngines` errors and include the
+  relevant lines when reporting an issue.
 
 ## Uninstallation
 
-To remove the mod:
-
-1. Delete `GameData/BrazilianEngines/` folder
-2. Remove any related mod entries in save files (optional)
-3. Restart KSP
-
-## Advanced Configuration
-
-### Custom Cost/Entry Costs
-
-Edit `GameData/BrazilianEngines/ENTRYCOST.cfg`:
-
-```cfg
-@PART[BRA-S20]:FOR[xxxRP0]
-{
-    %cost = 45          // Part cost (fund)
-    %entryCost = 2000   // Unlock cost (science)
-}
-```
-
-### Tech Tree Customization
-
-Edit `GameData/BrazilianEngines/TechTree.cfg` to move engines between tech nodes.
-
-### TestFlight Customization
-
-Edit `GameData/BrazilianEngines/TESTFLIGHT.cfg` to adjust reliability values.
+Delete `GameData/BrazilianEngines/`. Crafts/saves using BrazilianEngines
+parts will lose those parts, as with any part mod.
 
 ## Support
 
-**Issues or Questions?**
-- Open an issue: [GitHub Issues](https://github.com/Cross-Space/BrazilianEngines/issues)
-- Check existing issues first
-- Include KSP version, mod list, and error logs
-
-**Want to Contribute?**
-- See [CONTRIBUTING.md](CONTRIBUTING.md)
-- All contributions welcome!
-
-## Version History
-
-- **1.2.0** (2026-09-07) - "Programa Sonda" - Localization, restructuring
-- **1.0.0-unified** (2025-11-30) - Unified configurations
-- **1.1.0** (2025-10-21) - "Sonda" release
-- **1.0.0** (2025-08-26) - Initial release
+- Issues: [GitHub Issues](https://github.com/Cross-Space/BrazilianEngines/issues)
+  (include KSP version, game mode, mod list and log excerpts)
+- Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## License
 
-MIT License - See [LICENSE](LICENSE) file
-
----
-
-**Enjoy Brazilian rockets in KSP! 🇧🇷🚀**
+MIT — see [LICENSE](LICENSE).

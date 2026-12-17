@@ -1,0 +1,13 @@
+Flags dos paises latino-americanos (Argentina, Bolivia, Chile, Colombia,
+Costa_Rica, Cuba, Ecuador, El_Salvador, Guatemala, Guiana, Guiana_Francesa,
+Haiti, Honduras, Mexico, Nicaragua, Panama, Paraguai, Peru,
+Republica_Dominicana, Suriname, Uruguai, Venezuela):
+renderizadas em 1280 px a partir dos arquivos SVG do Wikimedia Commons
+(https://commons.wikimedia.org/wiki/File:Flag_of_<pais>.svg), todos em
+dominio publico (Public domain), verificado em 2026-12-16.
+
+CONAE.png, CONAE_Retro.png e CNIE.png: arquivos ja existentes no
+repositorio do mod, mantidos.
+Demais flags: programa espacial brasileiro e instituicoes associadas
+(AEB, CLA, CEA/Alcantara, CLBI, DCTA, IAOp, IFI, FAB, Forca Espacial
+Brasileira, OBCubesat), ja existentes no mod.

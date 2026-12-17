@@ -1,9 +1,13 @@
-Brazilian Engines legacy Waterfall note
-======================================
+Brazilian Engines - Waterfall setup
+====================================
 
-Waterfall_New.cfg has been disabled in v0.9.
+Fonte unica por familia (auditoria 15/12/2026):
+- Solidos (serie S, S50SL/S50Vac, N04/N09/N90): Waterfall_SRB_Local.cfg
+- Liquidos (L5/L15/L75 e familia Arion): Waterfall_Liquid_Classic.cfg
 
-Reason:
-- The active visual effects are now handled by WaterfallUnified.cfg using ROWaterfall-style template assignments.
-- Waterfall_New.cfg used direct ModuleWaterfallFX patches and :FOR[RSMP], which could create duplicated effects or accidentally declare RSMP in ModuleManager.
-- The file is preserved as .cfg.DISABLED for reference only and is not loaded by KSP/ModuleManager.
+WaterfallUnified.cfg foi REMOVIDO: ele aplicava um segundo no ROWaterfall
+nas mesmas pecas dos dois arquivos acima (pluma e audio duplicados).
+O unico conteudo exclusivo dele era a pluma do BRA-S50 legado, aposentado
+na mesma revisao (ver Parts/Engines/Solid/S50.cfg).
+
+Waterfall_New.cfg.DISABLED e RSMP_Config.cfg.DISABLE foram removidos na faxina de 15/12/2026 (v16).

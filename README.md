@@ -6,7 +6,7 @@
 
 BrazilianEngines brings engines inspired by Brazil's space program, combining historical designs with fictional creations that celebrate Brazil's aerospace potential. This is a version in development that seeks to honor the legacy of the national space program and, in particular, the 21 heroes of Alcântara.
 
-This mod is designed to work with *Realism Overhaul* and *Real Solar System*, offering a realistic space exploration experience in KSP.
+It runs in two modes: a realistic real-scale mode with *Realism Overhaul*, *Real Solar System* and *RP-1* (the mode it was designed for), and a balanced stock mode for the Kerbol system when Realism Overhaul is not installed. See [INSTALLATION.md](INSTALLATION.md) for both.
 
 ## Features
 
@@ -18,9 +18,17 @@ This mod is designed to work with *Realism Overhaul* and *Real Solar System*, of
 - **S30, S31, S33** - Second generation engines
 - **S40, S43, S44** - Third generation engines (VLS-1)
 
-#### Future Engines (In Development)
-- Liquid Engines: L5, L15, L75
-- MLBR Program: N04, N09, N90 and Arion liquid engine
+#### ML-BR Program
+- **N04, N09, N90** - Nauru solid motors with custom 3D models
+- Avionics rings for the three stages, interstage adapters, base skirt and payload fairing with base
+
+#### Liquid Engines
+- **L5, L15, L75** - Brazilian liquid engines in development at IAE
+- **Arion** family (Early/Mid/Advanced)
+
+#### S50
+- **S50 SL / S50 Vac** - VLM-1 first-stage motor, sea-level and vacuum versions, plus the S50+ 550 kN variant
+- Fairing base, 4 m and 5 m single-piece fairings and interstage ring for the VLM-1
 
 ### 3D Models
 - Custom 3D models for all S-series engines
@@ -28,28 +36,38 @@ This mod is designed to work with *Realism Overhaul* and *Real Solar System*, of
 
 ## Dependencies
 
-To use BrazilianEngines, you need the following mods installed:
+**ModuleManager** is the only hard dependency (it applies the patches for
+each game mode).
 
-- **ROEngines** - Provides base models and reference configurations
-- **Realism Overhaul** - Adds realism to KSP
-- **Real Solar System** - Realistic solar system
+- **Realistic mode (RO/RP-1)**: with **Realism Overhaul**, **Real Solar
+  System**, **ROEngines** (Arion models), **Waterfall** and **RealPlume**
+  installed, the mod runs at real scale with RP-1 tech tree, TestFlight
+  and ROWaterfall plumes.
+- **Balanced stock mode**: without Realism Overhaul, a ModuleManager
+  patch rebalances thrust, propellant, mass, Isp, costs and career for
+  the Kerbol system and adds stock plumes/sounds, without touching the
+  values RO/RP-1 uses. The Arion family stays hidden without ROEngines
+  (external models). Without ModuleManager there is no patch and stock
+  uses the real-scale values, oversized and without plume/sound.
 
 ## Installation
 
 1. Download the latest version of the mod from the [releases page](https://github.com/Cross-Space/BrazilianEngines/releases).
 2. Extract the `.zip` file and copy the `BrazilianEngines` folder to your *Kerbal Space Program* `GameData` folder.
-3. Make sure all dependencies listed above are installed correctly.
+3. Make sure ModuleManager is installed, plus the realistic-mode mods above if you play RO/RP-1.
 4. Launch KSP and enjoy the Brazilian engines in your missions!
 
 ## Current Status
 
-This is an actively developed project. Version 1.2.0+ includes:
+This is an actively developed project. Version 1.4.0 includes:
 
 - ✅ S-series solid engines with custom 3D models
-- ✅ Integration with RSS CommNet (Sites_RSS.cfg)
-- ⏳ Full integration with RP-1 technology tree
-- ⏳ Brazilian liquid engines (L5, L15, L75)
-- ⏳ 3D models for all engines
+- ✅ Complete ML-BR (motors, avionics, adapters, skirt and fairing)
+- ✅ Historical texture variants (S30, S20) and hypothetical white S50 variant
+- ✅ S50 SL / S50 Vac overhaul with new models, plus VLM-1 fairings and interstage
+- ✅ Liquid engines L5, L15, L75 and the Arion family
+- ✅ Full RP-1 integration (tech tree, TestFlight, EntryCost)
+- ✅ ROWaterfall plumes per stage and pt-BR/en-us localization
 
 We are working to improve the mod with more accurate descriptions, complete history of Brazilian space programs, and additional resources based on real projects.
 

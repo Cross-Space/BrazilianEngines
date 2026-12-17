@@ -2,6 +2,33 @@
 
 All notable changes to BrazilianEngines will be documented in this file.
 
+## v1.4.0 - 2026-12-16
+
+### ✨ Features
+- ML-BR completo: motores Nauru N04/N09/N90 com modelos próprios, aviônicos dos três estágios (com `massLimit` de controle RP-1), adaptadores/interstages, saia da base e carenagem com base (peça única desacoplável)
+- Variantes históricas de textura: S30 (VS-30 laranja, Sonda III, Sonda IV voo e exposição, VSB-30, VS-30 V15 e verde-escuro) e S20 (azul/branco da foto e branco/vermelho de réplica); variante branca hipotética do S50 SL e do S50 Vac
+- Overhaul dos S50: novos modelos S50 SL e S50 Vac com materiais por textura (carbono, proteção térmica, branco fosco e metal), variante S50+ de 550 kN
+- Estrutura do VLM-1: base da carenagem, carenagens de peça única de 4 m e 5 m e interstage, com colliders segmentados e cobertura RP-1
+- Motores líquidos L5, L15 e L75 e família Arion com configs RO/RP-1
+- Localização pt-BR/en-us ligada aos títulos e descrições das peças
+- Suporte stock balanceado para o Kerbol: sem Realism Overhaul, patch do ModuleManager ajusta desempenho, custos e carreira, adiciona as plumas stock do próprio KSP (chama, luz, faíscas, fumaça e som por família, com escala por motor; nos sólidos grandes, a pluma longa do SRB grande stock tipo Pollux/Kickback) orientadas pelo bocal e rodas de reação nos aviônicos do ML-BR e na base da carenagem do VLM, sem mudar a experiência RO/RP-1
+
+### 🔧 Improvements
+- Colliders segmentados convexos nas peças vazadas e simplificados nas sólidas (o furo dos anéis/aviônicos agora é acessível)
+- Plumas ROWaterfall por estágio: híbrida com glow nos estágios atmosféricos, vácuo com glow nos superiores
+- Auditoria de consistência: fonte única de Waterfall, cobertura completa de TechTree/TestFlight/EntryCost, empuxo/Isp/rated alinhados entre stock, RealFuels e TestFlight, thrust curves renormalizadas
+- Flags reorganizadas: mantidas as do programa espacial brasileiro e as dos países latino-americanos (bandeiras em alta resolução do Wikimedia Commons, domínio público, incluindo América Central, Caribe, Guianas e CONAE/CNIE); demais flags descartadas e nomes de arquivo padronizados
+- README e LICENSE dentro do pacote; `.version` atualizado para 1.4.0
+
+### 📦 Assets
+- BrazilianEngines-v1.4.0.zip
+
+### 📥 Installation
+1. Download the asset from this release.
+2. Extract it into your KSP folder (it contains `GameData/BrazilianEngines`).
+3. ModuleManager is the only hard dependency. For the realistic RO/RP-1 mode also install Realism Overhaul, ROEngines, Real Solar System, Waterfall and RealPlume; without Realism Overhaul the mod runs in balanced stock mode. See INSTALLATION.md.
+
+---
 ## v1.2.0 - "Programa Sonda" - 2026-09-07
 
 ### ✨ Features

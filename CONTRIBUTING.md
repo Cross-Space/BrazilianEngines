@@ -36,7 +36,7 @@ Found a bug or have a suggestion? Please open an issue on GitHub with:
 **Configuration Files (.cfg):**
 ```cfg
 // Use this format for comments
-@PART[BRA-S20]:FOR[xxxRP0]
+@PART[BRA-S20]:NEEDS[xxxRP0]
 {
     %TechRequired = solids1956
     %cost = 45
@@ -54,7 +54,8 @@ Found a bug or have a suggestion? Please open an issue on GitHub with:
 
 1. **Test your changes:**
    - Test in a clean KSP installation
-   - Test with RP-1, RealFuels, Realism Overhaul
+   - Test the realistic mode with RP-1, RealFuels, Realism Overhaul
+   - Test the balanced stock mode without Realism Overhaul (ModuleManager only)
    - Test with Waterfall enabled and disabled
    - Verify no duplicate entries
 
@@ -90,14 +91,9 @@ Found a bug or have a suggestion? Please open an issue on GitHub with:
 If you're creating 3D models:
 
 1. **File Format:** `.mu` (KSP model format)
-2. **Textures:** `.dds` format, 1024x1024 or 2048x2048
-3. **Naming:** Follow existing convention
-4. **Organization:**
-   ```
-   Models/<SERIES>/<ENGINE_ID>/
-   ├── model.mu
-   └── texture.dds
-   ```
+2. **Textures:** `.png` format, 1024x1024 or 2048x2048
+3. **Naming:** Follow existing convention; part `name` values use the `BRA-` prefix and never change in patch releases
+4. **Organization:** the `.cfg`, `.mu` and texture(s) live together in the matching `Parts/<type>/` folder (see DIRECTORY_STRUCTURE.md)
 5. **Documentation:** Include notes on:
    - Source materials/inspiration
    - Real-world references
@@ -131,11 +127,10 @@ Help us improve our docs:
 ## Development Setup
 
 ### Prerequisites
-- KSP 1.8 or later
-- Realism Overhaul
-- Real Solar System
-- RP-1
-- Waterfall (optional but recommended)
+- KSP 1.12.x (`.version` declares 1.12, minimum 1.8)
+- ModuleManager (only hard dependency; balanced stock mode)
+- For the realistic mode: Realism Overhaul, Real Solar System, ROEngines, RP-1
+- Waterfall + RealPlume (recommended for ROWaterfall plumes)
 
 ### Testing Configuration
 ```
