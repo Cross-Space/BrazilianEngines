@@ -11,7 +11,7 @@ All notable changes to BrazilianEngines will be documented in this file.
 - Estrutura do VLM-1: base da carenagem, carenagens de peça única de 4 m e 5 m e interstage, com colliders segmentados e cobertura RP-1
 - Motores líquidos L5, L15 e L75 e família Arion com configs RO/RP-1
 - Localização pt-BR/en-us ligada aos títulos e descrições das peças
-- Suporte stock balanceado para o Kerbol: sem Realism Overhaul, patch do ModuleManager ajusta desempenho, custos e carreira, adiciona as plumas stock do próprio KSP (chama, luz, faíscas, fumaça e som por família, com escala por motor) orientadas pelo bocal e rodas de reação nos aviônicos do ML-BR e na base da carenagem do VLM, sem mudar a experiência RO/RP-1
+- Suporte stock balanceado para o Kerbol: sem Realism Overhaul, patch do ModuleManager ajusta desempenho, custos e carreira, adiciona as plumas stock do próprio KSP (chama, luz, faíscas, fumaça e som por família, com escala por motor; nos sólidos grandes, a pluma longa do SRB grande stock tipo Pollux/Kickback) orientadas pelo bocal e rodas de reação nos aviônicos do ML-BR e na base da carenagem do VLM, sem mudar a experiência RO/RP-1
 
 ### 🔧 Improvements
 - Colliders segmentados convexos nas peças vazadas e simplificados nas sólidas (o furo dos anéis/aviônicos agora é acessível)
