@@ -36,13 +36,19 @@ This mod is designed to work with *Realism Overhaul* and *Real Solar System*, of
 
 ## Dependencies
 
-To use BrazilianEngines, you need the following mods installed:
+**ModuleManager** is the only hard dependency (it applies the patches for
+each game mode).
 
-- **ROEngines** - Provides base models and reference configurations
-- **Realism Overhaul** - Adds realism to KSP
-- **Real Solar System** - Realistic solar system
-- **ModuleManager** - Config patches
-- **Waterfall** and **RealPlume** - Engine plumes
+- **Realistic mode (RO/RP-1)**: with **Realism Overhaul**, **Real Solar
+  System**, **ROEngines** (Arion models), **Waterfall** and **RealPlume**
+  installed, the mod runs at real scale with RP-1 tech tree, TestFlight
+  and ROWaterfall plumes.
+- **Balanced stock mode**: without Realism Overhaul, a ModuleManager
+  patch rebalances thrust, propellant, mass, Isp, costs and career for
+  the Kerbol system and adds stock plumes/sounds, without touching the
+  values RO/RP-1 uses. The Arion family stays hidden without ROEngines
+  (external models). Without ModuleManager there is no patch and stock
+  uses the real-scale values, oversized and without plume/sound.
 
 ## Installation
 

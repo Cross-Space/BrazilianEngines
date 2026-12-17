@@ -13,22 +13,24 @@ família Arion, ML-BR (N04/N09/N90, aviônicos, adaptadores, saia e
 carenagem), S50SL/S50Vac com base, carenagens de 4/5 m e interstage
 do VLM-1, e a cápsula SARA.
 
-## Dependências
+## Dependências e modos de jogo
 
-- ModuleManager
-- Realism Overhaul / RealFuels / RP-1 (configs de motor, tech tree,
-  TestFlight e EntryCost)
-- ROEngines — dependência dura: os modelos da família Arion e do
-  BRA-S50 legado (oculto, mantido só para não quebrar saves) são
-  assets internos do ROEngines
-- Waterfall + ROWaterfall (plumas; RealPlume/SmokeScreen para a
-  fumaça dos templates híbridos)
+Dependência dura: **ModuleManager** (aplica os patches de cada modo).
+
+- **Realista (RO/RP-1)**: com Realism Overhaul / RealFuels / RP-1
+  instalados, o mod roda em escala real, com tech tree, TestFlight,
+  EntryCost e plumas ROWaterfall (Waterfall + RealPlume/SmokeScreen).
+  ROEngines fornece os modelos da família Arion e do BRA-S50 legado
+  (oculto, mantido só para não quebrar saves).
+- **Stock balanceado**: sem Realism Overhaul, o
+  `Patches/StockBalance.cfg` ajusta empuxo, propelente, massa, Isp,
+  custos e carreira para o Kerbol e adiciona pluma/som stock, sem
+  tocar nos valores que o RO/RP-1 usa. Sem ROEngines, a família Arion
+  fica oculta (modelo externo). Sem ModuleManager não há patch e o
+  stock puro usa os valores em escala real, desproporcionais e sem
+  pluma/som — instale o ModuleManager para o modo stock balanceado.
 
 Compatibilidade opcional: RSMP (patches em `Compatibility/RSMP/`).
-
-É um mod RO/RP-1 em escala real: não é balanceado nem suportado para
-KSP stock (sem RO/RP-1 as peças carregam, mas desproporcionais e sem
-pluma/som stock).
 
 ## Licença
 
