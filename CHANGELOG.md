@@ -26,7 +26,7 @@ All notable changes to BrazilianEngines will be documented in this file.
 ### 📥 Installation
 1. Download the asset from this release.
 2. Extract it into your KSP folder (it contains `GameData/BrazilianEngines`).
-3. Ensure all dependencies are installed: ModuleManager, Realism Overhaul, ROEngines, Real Solar System, Waterfall and RealPlume.
+3. ModuleManager is the only hard dependency. For the realistic RO/RP-1 mode also install Realism Overhaul, ROEngines, Real Solar System, Waterfall and RealPlume; without Realism Overhaul the mod runs in balanced stock mode. See INSTALLATION.md.
 
 ---
 ## v1.2.0 - "Programa Sonda" - 2026-09-07

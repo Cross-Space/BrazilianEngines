@@ -7,8 +7,10 @@ VLM-1, colliders segmentados nas peças
 vazadas, plumas ROWaterfall por estágio e auditoria de consistência
 RO/RP-1.
 
-Motores-foguete brasileiros para Kerbal Space Program, voltados ao
-Realism Overhaul / RP-1: série S do IAE, motores líquidos L5/L15/L75,
+Motores-foguete brasileiros para Kerbal Space Program, em dois modos:
+realista em escala real com Realism Overhaul / RP-1 (o modo para o qual
+foi desenhado) e stock balanceado para o Kerbol sem o RO. Série S do
+IAE, motores líquidos L5/L15/L75,
 família Arion, ML-BR (N04/N09/N90, aviônicos, adaptadores, saia e
 carenagem), S50SL/S50Vac com base, carenagens de 4/5 m e interstage
 do VLM-1, e a cápsula SARA.

@@ -6,7 +6,7 @@
 
 BrazilianEngines brings engines inspired by Brazil's space program, combining historical designs with fictional creations that celebrate Brazil's aerospace potential. This is a version in development that seeks to honor the legacy of the national space program and, in particular, the 21 heroes of Alcântara.
 
-This mod is designed to work with *Realism Overhaul* and *Real Solar System*, offering a realistic space exploration experience in KSP. It is a real-scale RO/RP-1 mod: it is not balanced or supported for stock KSP (without RO/RP-1 the parts load, but oversized and without stock plumes/sound).
+It runs in two modes: a realistic real-scale mode with *Realism Overhaul*, *Real Solar System* and *RP-1* (the mode it was designed for), and a balanced stock mode for the Kerbol system when Realism Overhaul is not installed. See [INSTALLATION.md](INSTALLATION.md) for both.
 
 ## Features
 
@@ -54,7 +54,7 @@ each game mode).
 
 1. Download the latest version of the mod from the [releases page](https://github.com/Cross-Space/BrazilianEngines/releases).
 2. Extract the `.zip` file and copy the `BrazilianEngines` folder to your *Kerbal Space Program* `GameData` folder.
-3. Make sure all dependencies listed above are installed correctly.
+3. Make sure ModuleManager is installed, plus the realistic-mode mods above if you play RO/RP-1.
 4. Launch KSP and enjoy the Brazilian engines in your missions!
 
 ## Current Status
