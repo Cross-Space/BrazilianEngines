@@ -11,3 +11,9 @@ repositorio do mod, mantidos.
 Demais flags: programa espacial brasileiro e instituicoes associadas
 (AEB, CLA, CEA/Alcantara, CLBI, DCTA, IAOp, IFI, FAB, Forca Espacial
 Brasileira, OBCubesat), ja existentes no mod.
+
+
+Institutional logos and emblems (AEB, FAB, DCTA, IAE, INPE, CLA, CLBI,
+CONAE and others) are third-party trademarks of their respective
+institutions. They are included for identification in game only and
+are NOT covered by this mod's MIT license.

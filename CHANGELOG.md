@@ -2,6 +2,21 @@
 
 All notable changes to BrazilianEngines will be documented in this file.
 
+## v1.5.0 - 2026-12-18
+
+### Features
+- VLS-1 fairing in two separating shells with payload adapter over the overhauled S44, optional blue variant in the S43 booster tone (white remains standard), and fairing-base separation on the top node for VLM and VLS
+- Stabilizing fins for the ML-BR and the VS-50/VLM first stage
+- CubeSat 1U/2U/4U payload buses with embedded solar panels and control, stack and surface separation, scaled for RO/RP-1 and ROKerbalism
+- Latin American and African CommNet tracking stations that RSS does not define (Natal CLBI, Cuiaba, Punta Lobos, Cordoba, Tolhuin, Matjiesfontein, Sunyani, Abuja and Space City), plus the Natal CLBI launch site linked to its ground station
+- Kerbalism/ROKerbalism compatibility patch: timed science experiments, hibernation and SAS level on avionics and CubeSat command parts
+
+### Improvements
+- SARA completed with ablative heat shield and nose-first reentry center of mass; no parachute and cold-gas RCS inactive until the part overhaul, by design
+- Filament-wound carbon texture, alodine chromate finish on the S50 metal, light surface imperfections and a standardized painted-white tone across parts; clean rockets by default, no stickers or insignias
+- Segmented convex colliders reduced across hollow parts, corrected structural masses (S23, S40, S40TM), standardized part tags and manufacturers, converted flag images to real PNG
+- PNG part textures throughout
+
 ## v1.4.0 - 2026-12-16
 
 ### ✨ Features
