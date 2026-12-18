@@ -16,6 +16,9 @@ All notable changes to BrazilianEngines will be documented in this file.
 - Filament-wound carbon texture, alodine chromate finish on the S50 metal, light surface imperfections and a standardized painted-white tone across parts; clean rockets by default, no stickers or insignias
 - Segmented convex colliders reduced across hollow parts, corrected structural masses (S23, S40, S40TM), standardized part tags and manufacturers, converted flag images to real PNG
 - PNG part textures throughout
+- Engine Isp audited against published data and class benchmarks: corrected vacuum/sea-level pairs across the solid and liquid families (e.g. S30 263 s, S50 Vac 279 s, L15 240 s vacuum) with coherent vacuum-to-sea-level deltas
+- CubeSat decoupler toggle in editor and flight (ROTanks-style staging toggle), corrected surface-separation node and ejection force, and payload adapters accept surface attachment anywhere on the top face
+- Fairing separation tuning: reduced ejection forces, small separation motors on the VLS shells and VLM fairings, and base colliders recessed so fairings leave without scraping
 
 ## v1.4.0 - 2026-12-16
 

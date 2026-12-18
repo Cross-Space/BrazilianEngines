@@ -15,9 +15,8 @@ VS-50/VLM tail fin), the VLS-1 fairing with two
 separating shells and payload adapter over the overhauled S44, the
 L5/L15/L75 liquid engines, the Arion family, the SARA capsule and
 Brazilian CubeSat buses (1U/2U/4U, body-fixed solar panels, stack
-or surface separation, each decoupler with its own editor staging
-toggle, enabled by default, plus a part variant that also disables
-the manual decouple event in flight).
+or surface separation, each decoupler with its own staging toggle
+in the editor and in flight, enabled by default, ROTanks-style).
 Historical texture variants for the S30 and S20, a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
 fairing shells and base (S43 booster blue, white remains standard),
