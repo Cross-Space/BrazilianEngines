@@ -1,39 +1,100 @@
 # BrazilianEngines
 
-Versão 1.4.0 — ML-BR completo (motores, aviônicos, adaptadores, saia e
-carenagem com base), variantes históricas de textura do S30 e do S20,
-variante branca hipotética dos S50, base/carenagens/interstage do
-VLM-1, colliders segmentados nas peças
-vazadas, plumas ROWaterfall por estágio e auditoria de consistência
-RO/RP-1.
+Brazilian rocket engines, real and fictional, for Kerbal Space Program.
+Version 1.5.0.
 
-Motores-foguete brasileiros para Kerbal Space Program, em dois modos:
-realista em escala real com Realism Overhaul / RP-1 (o modo para o qual
-foi desenhado) e stock balanceado para o Kerbol sem o RO. Série S do
-IAE, motores líquidos L5/L15/L75,
-família Arion, ML-BR (N04/N09/N90, aviônicos, adaptadores, saia e
-carenagem), S50SL/S50Vac com base, carenagens de 4/5 m e interstage
-do VLM-1, e a cápsula SARA.
+With Realism Overhaul and RP-1 the mod runs at real scale, the mode it
+was designed for. Without them, a ModuleManager patch rebalances it for
+the stock Kerbol system.
 
-## Dependências e modos de jogo
+Contents: the IAE S-series solid motors (S10 to S50), the complete
+ML-BR microlauncher (Nauru N04/N09/N90 motors, avionics, adapters,
+skirt, fairing and stabilizing fin), the S50 SL/Vac motors and VLM-1
+structure (fairing base, 4 m and 5 m fairings, interstage and the
+VS-50/VLM tail fin), the VLS-1 fairing with two
+separating shells and payload adapter over the overhauled S44, the
+L5/L15/L75 liquid engines, the Arion family, the SARA capsule and
+Brazilian CubeSat buses (1U/2U/4U, body-fixed solar panels, stack
+or surface mounting; no built-in decoupler on the buses), the SCD
+data-collection satellite (SCD-2 standard, SCD-1 and SCD-2A texture
+variants) and a dedicated 1.00 m VLS payload decoupler ring with
+ROTanks-style staging toggles for satellite separation.
+Historical texture variants for the S30 and S20, a hypothetical white
+variant for both S50 motors, an optional blue variant for the VLS-1
+fairing shells and base (S43 booster blue, white remains standard),
+a standardized painted-white tone across parts, segmented convex colliders on hollow
+parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us
+localization, 46
+flags (Brazilian space program and Latin American countries) and
+the Natal (CLBI) launch site under RSS (Alcântara is provided by
+RSS itself), plus Latin American and African CommNet tracking stations that RSS
+does not define (Natal CLBI, Cuiabá, Punta Lobos, Córdoba, Tolhuin,
+Matjiesfontein, Sunyani, Abuja and Egyptian Space City; Kourou,
+Santiago, Malargüe, Hartebeesthoek/Johannesburg, Kano, Libreville
+and Malindi come from RSS, so they are not duplicated here).
 
-Dependência dura: **ModuleManager** (aplica os patches de cada modo).
+Editor locations: SCD and CubeSats are in the Command (Pods) tab
+(probe cores, manufacturers INPE / INPE - AEB), the VLS decoupler in
+Coupling (IAE) and the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE);
+searching "SCD", "CubeSat", "VLS" or "empenagem" also finds them. In
+career they only appear after researching their tech node and buying
+the entry cost: stock unmannedTech (SCD/CubeSats), generalRocketry
+(decoupler) and stability (fins); RP-1 solids1992 (SCD/decoupler)
+and solids2009 (CubeSats/fins). Sandbox shows everything. Install by
+extracting the zip into GameData (it contains the BrazilianEngines
+folder); delete the old BrazilianEngines folder first so no stale
+files or ModuleManager cache hide new parts.
 
-- **Realista (RO/RP-1)**: com Realism Overhaul / RealFuels / RP-1
-  instalados, o mod roda em escala real, com tech tree, TestFlight,
-  EntryCost e plumas ROWaterfall (Waterfall + RealPlume/SmokeScreen).
-  ROEngines fornece os modelos da família Arion e do BRA-S50 legado
-  (oculto, mantido só para não quebrar saves).
-- **Stock balanceado**: sem Realism Overhaul, o
-  `Patches/StockBalance.cfg` ajusta empuxo, propelente, massa, Isp,
-  custos e carreira para o Kerbol e adiciona pluma/som stock, sem
-  tocar nos valores que o RO/RP-1 usa. Sem ROEngines, a família Arion
-  fica oculta (modelo externo). Sem ModuleManager não há patch e o
-  stock puro usa os valores em escala real, desproporcionais e sem
-  pluma/som — instale o ModuleManager para o modo stock balanceado.
+## Dependencies and game modes
 
-Compatibilidade opcional: RSMP (patches em `Compatibility/RSMP/`).
+Hard dependency: **ModuleManager** (applies the patches for each mode).
 
-## Licença
+- **Realistic (RO/RP-1)**: with Realism Overhaul / RealFuels / RP-1
+  installed, the mod runs at real scale with TechTree, TestFlight,
+  EntryCost and ROWaterfall plumes. ROEngines provides the models for
+  the Arion family and the legacy BRA-S50 (hidden, kept only so old
+  saves do not break).
+- **Balanced stock**: without Realism Overhaul, `Patches/StockBalance.cfg`
+  adjusts thrust, propellant, mass, Isp, costs and career for Kerbol
+  and adds stock plumes and sounds, without touching the values RO/RP-1
+  uses. Without ROEngines the Arion family stays hidden (external
+  model). Without ModuleManager there is no patch and pure stock uses
+  the real-scale values, disproportionate and without plume/sound —
+  install ModuleManager for the balanced stock mode.
 
-MIT — ver `LICENSE`.
+Plume matrix by installation (Tier 2, 2026-12-17):
+
+| Installation | Plumes |
+|---|---|
+| Stock + ModuleManager | Stock KSP plumes and sounds |
+| Stock + Waterfall and/or RealPlume (no ROWaterfall) | Stock KSP plumes and sounds (the ROWaterfall plume nodes only apply when ROWaterfall is installed, so these middle-ground installs are never left without a plume) |
+| RO/RP-1 + RealPlume | RealPlume |
+| RO/RP-1 + Waterfall + ROWaterfall | Hand-tuned ROWaterfall plumes per stage |
+
+Recommended for the realistic mode: Realism Overhaul, ROEngines, Real
+Solar System, Waterfall, RealPlume, SmokeScreen, Kopernicus (launch
+sites) and TestFlight (RP-1 reliability).
+
+Optional compatibility: RSMP (`Compatibility/RSMP/`). Note that RSMP
+**replaces** the hand-tuned ROWaterfall plumes with its own plume set;
+install it only if you prefer the RSMP look.
+
+Compatibility matrix (checked 2026-12-18):
+
+| Mod | Status |
+|---|---|
+| RP-1 / Realism Overhaul / RealFuels / TestFlight | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight reliability on all 25 engines |
+| Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, hibernation and SAS level on the avionics, CubeSat and SCD command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
+| Principia / Trajectories / Kerbal Engineer / MechJeb | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
+| Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
+| RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
+| BetterRCS | Partial — BetterRCS disables itself with RO; use the community BetterRCS RO Config patch |
+| B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
+
+## License
+
+MIT — see `LICENSE`. Institutional logos in `Flags/` are third-party
+trademarks of their respective institutions and are not covered by the
+MIT license; see `Flags/FLAGS_CREDITS.txt`.
+
+Dedicated to the 21 heroes of Alcântara.
