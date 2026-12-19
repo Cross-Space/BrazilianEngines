@@ -7,7 +7,9 @@ All notable changes to BrazilianEngines will be documented in this file.
 ### Features
 - VLS-1 fairing in two separating shells with payload adapter over the overhauled S44, optional blue variant in the S43 booster tone (white remains standard), and fairing-base separation on the top node for VLM and VLS
 - Stabilizing fins for the ML-BR and the VS-50/VLM first stage
-- CubeSat 1U/2U/4U payload buses with embedded solar panels and control, stack and surface separation, scaled for RO/RP-1 and ROKerbalism
+- CubeSat 1U/2U/4U payload buses with embedded solar panels and control, scaled for RO/RP-1 and ROKerbalism; separation is handled by dedicated decoupler parts, no built-in decoupler
+- SCD satellite (SCD-2 standard, SCD-1 and SCD-2A variants): octagonal body with fixed solar panels, UHF/S-band transmitter and data-collection science, no propulsion, as on the real spacecraft
+- VLS-1 payload decoupler ring with ROTanks-style staging toggle in editor and flight, ejection force calibrated for satellites
 - Latin American and African CommNet tracking stations that RSS does not define (Natal CLBI, Cuiaba, Punta Lobos, Cordoba, Tolhuin, Matjiesfontein, Sunyani, Abuja and Space City), plus the Natal CLBI launch site linked to its ground station
 - Kerbalism/ROKerbalism compatibility patch: timed science experiments, hibernation and SAS level on avionics and CubeSat command parts
 
@@ -17,7 +19,7 @@ All notable changes to BrazilianEngines will be documented in this file.
 - Segmented convex colliders reduced across hollow parts, corrected structural masses (S23, S40, S40TM), standardized part tags and manufacturers, converted flag images to real PNG
 - PNG part textures throughout
 - Engine Isp audited against published data and class benchmarks: corrected vacuum/sea-level pairs across the solid and liquid families (e.g. S30 263 s, S50 Vac 279 s, L15 240 s vacuum) with coherent vacuum-to-sea-level deltas
-- CubeSat decoupler toggle in editor and flight (ROTanks-style staging toggle), corrected surface-separation node and ejection force, and payload adapters accept surface attachment anywhere on the top face
+- Payload adapters accept surface attachment anywhere on the top face; CubeSat surface attachment inverted so the body sits outside the parent part
 - Fairing separation tuning: reduced ejection forces, small separation motors on the VLS shells and VLM fairings, and base colliders recessed so fairings leave without scraping
 
 ## v1.4.0 - 2026-12-16
