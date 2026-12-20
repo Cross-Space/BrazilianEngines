@@ -1,7 +1,7 @@
 # BrazilianEngines
 
 Brazilian rocket engines, real and fictional, for Kerbal Space Program.
-Version 1.4.1.
+Version 1.4.2.
 
 With Realism Overhaul and RP-1 the mod runs at real scale, the mode it
 was designed for. Without them, a ModuleManager patch rebalances it for
@@ -19,7 +19,7 @@ Historical texture variants for the S30 and S20, a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
 fairing shells and base (S43 booster blue, white remains standard),
 a standardized painted-white tone across parts, segmented convex colliders on hollow
-parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us
+parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us/es-es/fr-fr/de-de
 localization, 46
 flags (Brazilian space program and Latin American countries) and
 the Natal (CLBI) launch site under RSS (Alcântara is provided by

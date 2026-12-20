@@ -1,5 +1,30 @@
 # Changelog
 
+## v1.4.2
+
+### Localization
+- Added Spanish (es-es), French (fr-fr) and German (de-de) localizations,
+  complete alongside pt-BR and en-us: 147 keys each
+  (142 part/action keys plus 5 RealFuels engine-configuration
+  description keys)
+- Editor search tags now include Spanish, French and German terms
+  (carenado/coiffe/Nutzlastverkleidung, cohete/fusée/Rakete and more)
+- RealFuels engine configuration descriptions (Arion, L5, L15, L75) are
+  now in English instead of Portuguese: RealFuels reads them raw without
+  the KSP localizer, so English matches the RO interface; translations
+  are kept as localization keys for when RealFuels localizes them
+- Corrected outdated descriptions in every language: SARA (no parachute,
+  cold-gas RCS inactive until the part overhaul), L75 (gas-generator
+  turbopump, open cycle, ~70 bar chamber pressure) and S50 (thrust/Isp
+  follow published program values with declared gameplay adjustments)
+
+No part, model, texture or performance changes from 1.4.1. Only
+ModuleManager remains a hard dependency; balanced stock mode and
+RO/RP-1 mode are both preserved. Delete the old BrazilianEngines
+folder from GameData before extracting.
+
+Dedicated to the 21 heroes of Alcântara.
+
 ## v1.4.1
 
 ### Features
