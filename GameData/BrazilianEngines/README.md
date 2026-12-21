@@ -17,13 +17,19 @@ L5/L15/L75 liquid engines, the Arion family, the SARA capsule and
 Brazilian CubeSat buses (1U/2U/4U, body-fixed solar panels, stack
 or surface mounting; no built-in decoupler on the buses), the SCD
 data-collection satellite (SCD-2 standard, SCD-1 and SCD-2A texture
-variants) and a dedicated 1.00 m VLS payload decoupler ring with
-ROTanks-style staging toggles for satellite separation.
-Historical texture variants for the S30 and S20, a hypothetical white
+variants), the S43TM movable-nozzle variant of the S43 (the S43
+itself now has a fixed nozzle; S43B/S43C keep their earlier models
+for now) and a dedicated 1.00 m VLS payload decoupler ring that
+separates at its top node, with a ROTanks-style staging toggle, plus
+the VLS-1 control bay (avionics) and equipment bay (cold-gas
+nitrogen storage) with their solid roll motors and cold-gas RCS
+blocks on external nodes.
+Historical texture variants for the S30 and S20 (the S40TM VLS-1
+v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
 fairing shells and base (S43 booster blue, white remains standard),
 a standardized painted-white tone across parts, segmented convex colliders on hollow
-parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us
+parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us/es-es/fr-fr/de-de/it-it/ru/zh-cn/ja
 localization, 46
 flags (Brazilian space program and Latin American countries) and
 the Natal (CLBI) launch site under RSS (Alcântara is provided by
@@ -35,15 +41,18 @@ and Malindi come from RSS, so they are not duplicated here).
 
 Editor locations: SCD and CubeSats are in the Command (Pods) tab
 (probe cores, manufacturers INPE / INPE - AEB), the VLS decoupler in
-Coupling (IAE) and the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE);
-searching "SCD", "CubeSat", "VLS" or "empenagem" also finds them. In
-career they only appear after researching their tech node and buying
-the entry cost: stock unmannedTech (SCD/CubeSats), generalRocketry
-(decoupler) and stability (fins); RP-1 solids1992 (SCD/decoupler)
-and solids2009 (CubeSats/fins). Sandbox shows everything. Install by
-extracting the zip into GameData (it contains the BrazilianEngines
-folder); delete the old BrazilianEngines folder first so no stale
-files or ModuleManager cache hide new parts.
+Coupling (IAE), the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE),
+the VLS-1 control bay in Pods, the equipment bay in Payload, the RCS
+block in Control and the roll motor in Engine; searching "SCD",
+"CubeSat", "VLS" or "empenagem" also finds them. In career they only
+appear after researching their tech node and buying the entry cost:
+stock unmannedTech (SCD/CubeSats), generalRocketry (decoupler and the
+VLS-1 bays/RCS/roll motor) and stability (fins); RP-1 solids1992
+(SCD, decoupler and the VLS-1 bays/RCS/roll motor) and solids2009
+(CubeSats/fins). Sandbox shows everything. Install by extracting the
+release zip into your KSP folder (it contains
+GameData/BrazilianEngines); delete the old BrazilianEngines folder
+first so no stale files or ModuleManager cache hide new parts.
 
 ## Dependencies and game modes
 
@@ -72,23 +81,23 @@ Plume matrix by installation (Tier 2, 2026-12-17):
 | RO/RP-1 + Waterfall + ROWaterfall | Hand-tuned ROWaterfall plumes per stage |
 
 Recommended for the realistic mode: Realism Overhaul, ROEngines, Real
-Solar System, Waterfall, RealPlume, SmokeScreen, Kopernicus (launch
+Solar System, Waterfall, RealPlume, SmokeScreen, Kopernicus + KSCSwitcher (launch
 sites) and TestFlight (RP-1 reliability).
 
 Optional compatibility: RSMP (`Compatibility/RSMP/`). Note that RSMP
-**replaces** the hand-tuned ROWaterfall plumes with its own plume set;
+**replaces** the hand-tuned ROWaterfall plumes of the 19 covered solid engines with its own plume set (liquid engines and the VLS-1 roll motor keep their ROWaterfall plumes);
 install it only if you prefer the RSMP look.
 
-Compatibility matrix (checked 2026-12-18):
+Compatibility matrix (checked 2026-12-21):
 
 | Mod | Status |
 |---|---|
-| RP-1 / Realism Overhaul / RealFuels / TestFlight | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight reliability on all 25 engines |
-| Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, hibernation and SAS level on the avionics, CubeSat and SCD command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
+| RP-1 / Realism Overhaul / RealFuels / TestFlight | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight reliability on all 27 visible engines |
+| Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, hibernation and SAS level on the avionics, CubeSat, SCD and VLS-1 control-bay command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
 | Principia / Trajectories / Kerbal Engineer / MechJeb | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
 | Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
 | RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
-| BetterRCS | Partial — BetterRCS disables itself with RO; use the community BetterRCS RO Config patch |
+| BetterRCS | Compatible — stock installs get BetterRCS plumes on the VLS-1 RCS block through its stock ModuleRCSFX (running effect, useZaxis); BetterRCS disables itself with RO, where the block uses its own Waterfall RCS jet instead (thrust and nitrogen feed are unaffected either way) |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
 
 ## License
@@ -98,3 +107,4 @@ trademarks of their respective institutions and are not covered by the
 MIT license; see `Flags/FLAGS_CREDITS.txt`.
 
 Dedicated to the 21 heroes of Alcântara.
+
