@@ -2,6 +2,79 @@
 
 All notable changes to BrazilianEngines will be documented in this file.
 
+## Unreleased
+
+### Features
+- Sonda I sounding kit (class 0.114 m): nose cone, avionics with
+  meteorological payload experiment, recovery parachute compartment,
+  payload decoupler, interstage and stabilizing fins for both stages,
+  plus overhauled S10-1/S10-2 motor models with four external fin
+  nodes each (4x stack symmetry fills all four). The interstage stays
+  with the upper stage; the payload decoupler separates at its top
+  node. Localization for the new parts in all 9 KSP languages.
+  Note: the new S10 thrustTransforms sit at the model origin instead
+  of the nozzle exit, so plume offsets compensate to the exit in
+  every mode; re-exporting the motors with the transform at the exit
+  removes the need for the offsets. Existing craft keep working, but
+  S10 node heights changed with the new models, so check stacked
+  S10 craft in the editor.
+
+### Fixes and improvements
+- Sonda I fin symmetry: the four external fin nodes on the S10-1/S10-2
+  were numbered as opposite pairs (+X/-X/+Z/-Z); the editor maps
+  symmetry counterparts by node order, so the 90-degree counterpart
+  landed on the opposite node and 4x symmetry did not fill. Nodes are
+  now numbered sequentially around the axis (fin1 +X, fin2 +Z,
+  fin3 -X, fin4 -Z); positions and directions are unchanged. Craft
+  saved with v123 fins: remove and re-place the fins. Fin lift/pressure
+  offsets now match the centre of mass offset.
+- Sonda I interstage material converted from Unity Standard to
+  KSP/Specular (white SpecColor, Shininess 0.3) and its single
+  non-convex collider replaced with 16 convex ring wedges, so the
+  bore stays open; the visual mesh is unchanged.
+- Arion Advanced ROWaterfall plume offset corrected to the value
+  checked in the WaterfallFX Editor (template
+  rowaterfall-hypergolic-superdraco, offset Z 0.46 instead of 0.44;
+  scale 0.23/0.23/0.2 unchanged), seating the plume at the long
+  nozzle exit.
+- SASServiceLevel moved into the base config of the remaining
+  avionics (ML-BR avionics 1/2/3, VLM fairing base, CubeSat
+  1U/2U/4U and SARA at level 3; SCD at level 1, matching the
+  existing stock and Kerbalism values), so RO without
+  RP-1/Kerbalism gets the declared SAS modes instead of stability
+  assist only. The now-redundant stock-mode SAS patch was removed.
+- VLS-1 equipment bay cold-gas capacity set to 40,000 units of
+  nitrogen in RealFuels/RO (200 L ServiceModule tank, about 50 kg),
+  as requested; the stock MonoPropellant load is now 12.5 units,
+  the same propellant mass and RCS endurance.
+- VLS-1 roll motors igniting under liquid-engine rules in
+  RealFuels/TestFlight: the RealFuels patch deleted the base engine
+  module (which declares EngineType = SolidBooster) and the
+  replacement ModuleEnginesRF did not repeat it, so the motor fell
+  back to the LiquidFuel default; its TestFlight entry also lacked
+  ignition/cycle reliability and isSolid, leaving generic defaults.
+  Both fixed with solid-motor values (thrust, Isp, burn time and the
+  halved plume unchanged). The N04/N09/N90 RealFuels modules had
+  the same missing EngineType and were corrected the same way.
+- VLS-1 control bay avionics: RP-1 massLimit raised from 50 t to
+  55 t (the real vehicle lifts off at about 50.7 t plus payload, so
+  the full stack sat above the limit and the avionics would not
+  command it at liftoff), and SASServiceLevel 3 moved into the base
+  config so RO without RP-1/Kerbalism gets full SAS instead of
+  stability assist only.
+- VLS-1 RCS BetterRCS compatibility: explicit correctly rotated
+  Waterfall jet replaces the generic BetterRCS config, which assumes
+  the stock RCS transform convention and missed this part's
+  engine-convention nozzles (useZaxis).
+- VLS-1 fairing shell symmetry: the two shell nodes on the fairing
+  base sat coincident on the axis at the 2.7 joint height, so 2x
+  editor symmetry never filled the second shell (a node on the axis
+  rotates onto itself). The base nodes moved out to the sides
+  (0.5 m from the axis, same 2.7 height) and the shell node moved
+  the same amount, so the assembled fairing is unchanged and 2x
+  symmetry now places both shells. Reattach shells on existing
+  craft
+
 ## v1.5.0
 
 ### Features

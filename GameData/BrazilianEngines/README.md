@@ -23,7 +23,10 @@ for now) and a dedicated 1.00 m VLS payload decoupler ring that
 separates at its top node, with a ROTanks-style staging toggle, plus
 the VLS-1 control bay (avionics) and equipment bay (cold-gas
 nitrogen storage) with their solid roll motors and cold-gas RCS
-blocks on external nodes.
+blocks on external nodes, and the Sonda I sounding kit (nose cone,
+avionics with meteorological payload, recovery parachute, payload
+decoupler, interstage and fins for the overhauled S10-1/S10-2
+motors, whose external fin nodes fill with 4x symmetry).
 Historical texture variants for the S30 and S20 (the S40TM VLS-1
 v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
@@ -43,8 +46,10 @@ Editor locations: SCD and CubeSats are in the Command (Pods) tab
 (probe cores, manufacturers INPE / INPE - AEB), the VLS decoupler in
 Coupling (IAE), the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE),
 the VLS-1 control bay in Pods, the equipment bay in Payload, the RCS
-block in Control and the roll motor in Engine; searching "SCD",
-"CubeSat", "VLS" or "empenagem" also finds them. In career they only
+block in Control and the roll motor in Engine; the Sonda I avionics
+are in Pods, cone and fins in Aero, parachute in Utility, decoupler
+in Coupling and interstage in Structural; searching "SCD",
+"CubeSat", "VLS", "Sonda" or "empenagem" also finds them. In career they only
 appear after researching their tech node and buying the entry cost:
 stock unmannedTech (SCD/CubeSats), generalRocketry (decoupler and the
 VLS-1 bays/RCS/roll motor) and stability (fins); RP-1 solids1992
