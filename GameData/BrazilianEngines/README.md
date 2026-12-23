@@ -1,7 +1,7 @@
 # BrazilianEngines
 
 Brazilian rocket engines, real and fictional, for Kerbal Space Program.
-Version 1.5.1.
+Version 1.5.2.
 
 With Realism Overhaul and RP-1 the mod runs at real scale, the mode it
 was designed for. Without them, a ModuleManager patch rebalances it for
@@ -23,12 +23,21 @@ for now) and a dedicated 1.00 m VLS payload decoupler ring that
 separates at its top node, with a ROTanks-style staging toggle, plus
 the VLS-1 control bay (avionics) and equipment bay (cold-gas
 nitrogen storage) with their solid roll motors and cold-gas RCS
-blocks on external nodes, and the Sonda I sounding kit (nose cone,
+blocks on external nodes, a VS-40 extender/interstage section
+reusing the VLS-1 equipment bay shell (1.00 m, matching the S40;
+empty structure separating at its top node, staying with the S40),
+the Sonda I sounding kit (nose cone,
 avionics with meteorological payload, recovery parachute, payload
 decoupler, interstage and fins for the overhauled S10-1/S10-2
 motors, whose external fin nodes fill with 4x symmetry; all nine
 kit parts carry red/blue/white/green/orange color variants, red by
-default).
+default), and the Sonda II sounding kit (experiment and avionics
+cone with the recovery parachute coupled inside its base, payload
+decoupler separating at its top node and stabilizing fins for the
+overhauled S20 motor, whose external fin nodes fill with 4x
+symmetry; all six kit parts carry the standard palette color
+variants plus the original Sonda II blue, modeled colors by
+default, and the S20 keeps its historical variants).
 Historical texture variants for the S30 and S20 (the S40TM VLS-1
 v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
@@ -50,7 +59,10 @@ Coupling (IAE), the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE),
 the VLS-1 control bay in Pods, the equipment bay in Payload, the RCS
 block in Control and the roll motor in Engine; the Sonda I avionics
 are in Pods, cone and fins in Aero, parachute in Utility, decoupler
-in Coupling and interstage in Structural; searching "SCD",
+in Coupling and interstage in Structural; the Sonda II cone is in
+Pods, fin in Aero, parachute in Utility and decoupler in Coupling;
+the VS-40
+extender/interstage is in Structural; searching "SCD",
 "CubeSat", "VLS", "Sonda" or "empenagem" also finds them. In career they only
 appear after researching their tech node and buying the entry cost:
 stock unmannedTech (SCD/CubeSats), generalRocketry (decoupler and the
@@ -87,7 +99,7 @@ Plume matrix by installation (Tier 2, 2026-12-17):
 | RO/RP-1 + RealPlume | RealPlume |
 | RO/RP-1 + Waterfall + ROWaterfall | Hand-tuned ROWaterfall plumes per stage |
 
-The Sonda I recovery parachute works with the stock module and,
+The Sonda I and Sonda II recovery parachutes work with the stock module and,
 when RealChute is installed, through a RealChuteModule compatibility
 patch that borrows RealChute's canopy model (the part model is only
 the compartment).
@@ -110,7 +122,7 @@ Compatibility matrix (checked 2026-12-22 against the RP-1 express install and RO
 | Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
 | RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
 | BetterRCS (+ BetterRCS RO Config) | Compatible — the VLS-1 RCS nozzles use the engine convention (useZaxis, exhaust +Z), so an explicit patch replaces BetterRCS' generic Y-axis plume with a correctly rotated Waterfall jet, applied LAST so no generic or RO-config regex can re-point it; exactly one plume in stock, stock+BetterRCS, RO and RO+BetterRCS(+RO Config). Thrust and nitrogen feed are unaffected |
-| RealAntennas | Compatible — `Compatibility/RealAntennas.cfg` converts the internal antenna of the 11 command parts (ML-BR/VLM/VLS/Sonda I avionics, SARA, SCD, CubeSats) to an omni ModuleRealAntenna (referenceGain 1.5 dBi, declared estimate); without it the stock transmitter stays |
+| RealAntennas | Compatible — `Compatibility/RealAntennas.cfg` converts the internal antenna of the 12 command parts (ML-BR/VLM/VLS/Sonda I avionics, Sonda II cone, SARA, SCD, CubeSats) to an omni ModuleRealAntenna (referenceGain 1.5 dBi, declared estimate); without it the stock transmitter stays |
 | FAR / RealHeat / Kerbal Joint Reinforcement / TweakScale | Compatible — no part config needed; fins are ModuleLiftingSurface parts FAR voxelizes from colliders, temperatures are in Kelvin RO ranges, no TweakScale module is added (RP-1 parts are not tweakable) |
 | MechJeb / Principia / Trajectories / Kerbal Engineer | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
