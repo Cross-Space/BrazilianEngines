@@ -4,7 +4,7 @@ Brazilian rocket engines and spacecraft parts for Kerbal Space Program,
 built for Realism Overhaul / RP-1 / RSS and balanced to also work in
 pure stock.
 
-## What's inside (v1.5.1)
+## What's inside (v1.5.2)
 
 - **27 visible engines** from the Brazilian space program: the S-series
   solids (S10-1/S10-2, S20, S23, S30, S31, S33, S40, S40TM, S43, S43TM,
@@ -17,6 +17,12 @@ pure stock.
   experiment, recovery parachute (RealChute compatible), decoupler,
   interstage, fins and overhauled S10-1/S10-2 motors, in five color
   variants (red, blue, white, green, orange).
+- **Sonda II sounding kit**: experiment/avionics cone, recovery
+  parachute (RealChute compatible), decoupler, stabilizing fins and
+  overhauled S20/S23 motors, in the standard palette variants plus
+  the original Sonda II blue; the S20 keeps its historical variants.
+- **VS-40 extender/interstage**: empty 1.00 m section reusing the
+  VLS-1 equipment bay shell, separating at its top node.
 - **Payloads**: SCD-1 satellite, CubeSat 1U/2U/4U and the SARA suborbital
   platform.
 - **ML-BR / VLM structure**: avionics rings, adapters, interstage, skirt,
@@ -42,14 +48,13 @@ Download the release zip and extract it into your KSP folder, so that
 [INSTALLATION.md](INSTALLATION.md) and the in-package README for editor
 locations, career nodes and the plume compatibility matrix.
 
-## Upgrading from 1.5.0
+## Upgrading from 1.5.1
 
-Back up your save first. No parts were removed or renamed, but the
-VLS-1 fairing shells should be reattached (2x symmetry fix), S10
-stacks checked against the new motor models, and an S50plus
-configuration reselected if it fell back to the base configuration.
-S33, S43TM, S50 and the VLS-1 RCS change performance of existing
-craft. Full details in [CHANGELOG.md](CHANGELOG.md).
+Back up your save first. No part was removed or renamed. S20/S23
+have new models and node heights (+/-1.31 and +/-0.72), so check
+stacked craft in the editor; craft without a stored S20 variant
+now spawn in the new standard gray. Delete the old
+BrazilianEngines folder from GameData before extracting.
 
 ## License
 

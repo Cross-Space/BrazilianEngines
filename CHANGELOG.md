@@ -2,6 +2,70 @@
 
 All notable changes to BrazilianEngines will be documented in this file.
 
+## v1.5.2
+
+### Features
+- Sonda II sounding kit (class 0.300 m): experiment and avionics
+  cone (command, telemetry, battery, atmospheric experiment) with
+  two downward nodes (parachute coupled inside the cone base at
+  the origin node, rocket joint at -0.05), recovery parachute
+  compartment (stock module with calibrated drag plus RealChute
+  compatibility borrowing RealChute's canopy, same pattern as
+  Sonda I), payload decoupler separating at its top node (ring
+  stays with the S20; hollow collider segmented into convex
+  wedges) and stabilizing fin. Overhauled S20 and S23 motor
+  models: hand nodes at +/-1.31 (S20) and +/-0.72 (S23),
+  thrustTransforms named 'thrustTransform S20'/'thrustTransform
+  S23' at the nozzle exit (all plume/engine consumers re-pointed,
+  no plume offsets), four external fin nodes on the S20 filling
+  with 4x symmetry (sequential numbering around the axis). All six kit
+  parts (cone, parachute, decoupler, fin, S20, S23) carry the
+  standard red/blue/white/green/orange palette variants plus the
+  original Sonda II blue (0,64,98, the modeled cone/decoupler
+  color, default on those two; the palette blue 0,105,150 is a
+  separate variant there), modeled colors by default; the S20
+  gains a standard gray variant (new model color, default) and
+  keeps its historical blue/white and white/red variants
+  repainted on the new UV. RP-1 placement with the S20 (solids1956), avionics
+  massLimit 0.5 t with margin over the complete vehicle, stock
+  balance without RO, Kerbalism timed experiment, RealAntennas
+  omni on the cone, localization in all 9 languages. Masses,
+  costs, drag and ejection force are declared estimates.
+  Note: S20/S23 node heights changed with the new models, so
+  check stacked craft in the editor; craft saved with an S20
+  historical variant keep it, craft without a stored variant now
+  spawn in the new standard gray. The new S20 model also fixes
+  the old truncated texture reference.
+- VS-40 extender/interstage section reusing the VLS-1 equipment bay
+  model and texture (1.00 m diameter shell, matching the S40 first
+  stage; hand node heights of the bay kept: top 0.445, bottom
+  -0.425). Empty structure: no external RCS nodes, battery or
+  cold-gas storage. It separates at its top node, staying with the
+  S40 while the upper stage leaves upward. RP-1 placement in
+  solids1992 (VS-40 era), stock balance without RO, localization
+  in all 9 languages. Mass, costs and ejection force are declared
+  estimates.
+
+### Fixes and improvements
+- Sonda I avionics color selector was inert: its
+  ModulePartVariants sat inside the EXPERIMENT_DEFINITION instead
+  of the PART. Moved into the part; the five palette variants now
+  apply like on the rest of the Sonda I kit. The internal audit
+  now flags any MODULE outside a PART.
+
+### Upgrading from 1.5.1
+Back up your save first. No part was removed or renamed, so saves
+load, but review craft that use these parts:
+- S20/S23 have new models and node heights (+/-1.31 and +/-0.72);
+  check stacked craft in the editor. Craft saved with an S20
+  historical variant keep it; craft without a stored variant now
+  spawn in the new standard gray
+- The Sonda I avionics color selector now works; existing craft
+  keep their stored variant
+
+Only ModuleManager remains a hard dependency. Delete the old
+BrazilianEngines folder from GameData before extracting.
+
 ## v1.5.1
 
 ### Features
