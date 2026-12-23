@@ -1,7 +1,7 @@
 # BrazilianEngines
 
 Brazilian rocket engines, real and fictional, for Kerbal Space Program.
-Version 1.5.0.
+Version 1.5.1.
 
 With Realism Overhaul and RP-1 the mod runs at real scale, the mode it
 was designed for. Without them, a ModuleManager patch rebalances it for
@@ -23,7 +23,12 @@ for now) and a dedicated 1.00 m VLS payload decoupler ring that
 separates at its top node, with a ROTanks-style staging toggle, plus
 the VLS-1 control bay (avionics) and equipment bay (cold-gas
 nitrogen storage) with their solid roll motors and cold-gas RCS
-blocks on external nodes.
+blocks on external nodes, and the Sonda I sounding kit (nose cone,
+avionics with meteorological payload, recovery parachute, payload
+decoupler, interstage and fins for the overhauled S10-1/S10-2
+motors, whose external fin nodes fill with 4x symmetry; all nine
+kit parts carry red/blue/white/green/orange color variants, red by
+default).
 Historical texture variants for the S30 and S20 (the S40TM VLS-1
 v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
@@ -43,8 +48,10 @@ Editor locations: SCD and CubeSats are in the Command (Pods) tab
 (probe cores, manufacturers INPE / INPE - AEB), the VLS decoupler in
 Coupling (IAE), the ML-BR/VLM fins in Aero (CENIC / AVIBRAS - IAE),
 the VLS-1 control bay in Pods, the equipment bay in Payload, the RCS
-block in Control and the roll motor in Engine; searching "SCD",
-"CubeSat", "VLS" or "empenagem" also finds them. In career they only
+block in Control and the roll motor in Engine; the Sonda I avionics
+are in Pods, cone and fins in Aero, parachute in Utility, decoupler
+in Coupling and interstage in Structural; searching "SCD",
+"CubeSat", "VLS", "Sonda" or "empenagem" also finds them. In career they only
 appear after researching their tech node and buying the entry cost:
 stock unmannedTech (SCD/CubeSats), generalRocketry (decoupler and the
 VLS-1 bays/RCS/roll motor) and stability (fins); RP-1 solids1992
@@ -80,24 +87,32 @@ Plume matrix by installation (Tier 2, 2026-12-17):
 | RO/RP-1 + RealPlume | RealPlume |
 | RO/RP-1 + Waterfall + ROWaterfall | Hand-tuned ROWaterfall plumes per stage |
 
+The Sonda I recovery parachute works with the stock module and,
+when RealChute is installed, through a RealChuteModule compatibility
+patch that borrows RealChute's canopy model (the part model is only
+the compartment).
+
 Recommended for the realistic mode: Realism Overhaul, ROEngines, Real
 Solar System, Waterfall, RealPlume, SmokeScreen, Kopernicus + KSCSwitcher (launch
-sites) and TestFlight (RP-1 reliability).
+sites), TestFlight (RP-1 reliability) and RealChute (recovery
+parachutes).
 
 Optional compatibility: RSMP (`Compatibility/RSMP/`). Note that RSMP
 **replaces** the hand-tuned ROWaterfall plumes of the 19 covered solid engines with its own plume set (liquid engines and the VLS-1 roll motor keep their ROWaterfall plumes);
 install it only if you prefer the RSMP look.
 
-Compatibility matrix (checked 2026-12-21):
+Compatibility matrix (checked 2026-12-22 against the RP-1 express install and RO/RP-1 dependency lists):
 
 | Mod | Status |
 |---|---|
-| RP-1 / Realism Overhaul / RealFuels / TestFlight | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight reliability on all 27 visible engines |
+| RP-1 / Realism Overhaul / RealFuels / TestFlight or TestLite | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight/TestLite reliability on all 27 visible engines. Local RP-1/RO configs are overlap-guarded: if the upstream RP-1/RO configs (migrated by PR) are present, the local copies stand down instead of duplicating engine configs, tanks or reliability data |
 | Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, hibernation and SAS level on the avionics, CubeSat, SCD and VLS-1 control-bay command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
-| Principia / Trajectories / Kerbal Engineer / MechJeb | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
 | Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
 | RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
-| BetterRCS | Compatible — stock installs get BetterRCS plumes on the VLS-1 RCS block through its stock ModuleRCSFX (running effect, useZaxis); BetterRCS disables itself with RO, where the block uses its own Waterfall RCS jet instead (thrust and nitrogen feed are unaffected either way) |
+| BetterRCS (+ BetterRCS RO Config) | Compatible — the VLS-1 RCS nozzles use the engine convention (useZaxis, exhaust +Z), so an explicit patch replaces BetterRCS' generic Y-axis plume with a correctly rotated Waterfall jet, applied LAST so no generic or RO-config regex can re-point it; exactly one plume in stock, stock+BetterRCS, RO and RO+BetterRCS(+RO Config). Thrust and nitrogen feed are unaffected |
+| RealAntennas | Compatible — `Compatibility/RealAntennas.cfg` converts the internal antenna of the 11 command parts (ML-BR/VLM/VLS/Sonda I avionics, SARA, SCD, CubeSats) to an omni ModuleRealAntenna (referenceGain 1.5 dBi, declared estimate); without it the stock transmitter stays |
+| FAR / RealHeat / Kerbal Joint Reinforcement / TweakScale | Compatible — no part config needed; fins are ModuleLiftingSurface parts FAR voxelizes from colliders, temperatures are in Kelvin RO ranges, no TweakScale module is added (RP-1 parts are not tweakable) |
+| MechJeb / Principia / Trajectories / Kerbal Engineer | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
 
 ## License
