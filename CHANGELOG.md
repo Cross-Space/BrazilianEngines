@@ -11,6 +11,7 @@ All notable changes to BrazilianEngines will be documented in this file.
 - Optional Hullcam VDS, RemoteTech, Community Tech Tree and SCANsat support.
 - Staging toggles on decouplers, interstages and fairing bases (ROTanks style).
 - Vasco da Gama shield flag, 47 flags in total.
+- S44 texture variant from a VS-40 flight (blue/white striped scheme), selectable in the editor.
 
 ### Fixes
 - Motor masses, thrust and burn times cross-checked against the AEB Observatory panel table and Palmerio/IAE sources (table, method and divergences documented in SOURCES.md); where panel values conflict, mean thrust and burn close by total impulse and estimates are labelled. L5 burn time is now 90 s.
