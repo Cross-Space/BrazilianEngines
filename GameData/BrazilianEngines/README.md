@@ -1,7 +1,7 @@
 # BrazilianEngines
 
 Brazilian rocket engines, real and fictional, for Kerbal Space Program.
-Version 1.5.2.
+Version 1.6.0.
 
 With Realism Overhaul and RP-1 the mod runs at real scale, the mode it
 was designed for. Without them, a ModuleManager patch rebalances it for
@@ -13,7 +13,8 @@ skirt, fairing and stabilizing fin), the S50 SL/Vac motors and VLM-1
 structure (fairing base, 4 m and 5 m fairings, interstage and the
 VS-50/VLM tail fin), the VLS-1 fairing with two
 separating shells and payload adapter over the overhauled S44, the
-L5/L15/L75 liquid engines, the Arion family, the SARA capsule and
+L5/L15/L75 liquid engines and the Arion family (liquid engines keep
+only their original color, no color variants), the SARA capsule and
 Brazilian CubeSat buses (1U/2U/4U, body-fixed solar panels, stack
 or surface mounting; no built-in decoupler on the buses), the SCD
 data-collection satellite (SCD-2 standard, SCD-1 and SCD-2A texture
@@ -36,16 +37,28 @@ cone with the recovery parachute coupled inside its base, payload
 decoupler separating at its top node and stabilizing fins for the
 overhauled S20 motor, whose external fin nodes fill with 4x
 symmetry; all six kit parts carry the standard palette color
-variants plus the original Sonda II blue, modeled colors by
-default, and the S20 keeps its historical variants).
+variants, modeled colors by
+default, and the S20 keeps its historical patterned variants), the Sonda
+III kit (stage adapters and stabilizing fins for the overhauled
+S30 motor, whose external fin nodes fill with 4x symmetry) and
+the Sonda IV kit (avionics/nose cone with two downward nodes,
+experiment module, two-part S40-to-S30 adapter whose lower half
+is the first-stage avionics, and S40 fins with a small roll
+motor at the tip to spin the rocket and stabilize the S30 before
+separation). The S30, S31 and S33 motors were overhauled with
+new models; all kit parts carry the standard palette color
+variants with the shared painted white by default, and the S30
+keeps its historical variants repainted on the new UV.
 Historical texture variants for the S30 and S20 (the S40TM VLS-1
 v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
 fairing shells and base (S43 booster blue, white remains standard),
-a standardized painted-white tone across parts, segmented convex colliders on hollow
+one standardized tone per painted color across parts (darker white,
+VLS blue, standard red/green/orange), segmented convex colliders on hollow
 parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us/es-es/fr-fr/de-de/it-it/ru/zh-cn/ja
-localization, 46
-flags (Brazilian space program and Latin American countries) and
+localization, 47
+flags (Brazilian space program, Latin American countries and the
+Vasco da Gama shield) and
 the Natal (CLBI) launch site under RSS (Alcântara is provided by
 RSS itself), plus Latin American and African CommNet tracking stations that RSS
 does not define (Natal CLBI, Cuiabá, Punta Lobos, Córdoba, Tolhuin,
@@ -69,9 +82,9 @@ stock unmannedTech (SCD/CubeSats), generalRocketry (decoupler and the
 VLS-1 bays/RCS/roll motor) and stability (fins); RP-1 solids1992
 (SCD, decoupler and the VLS-1 bays/RCS/roll motor) and solids2009
 (CubeSats/fins). Sandbox shows everything. Install by extracting the
-release zip into your KSP folder (it contains
-GameData/BrazilianEngines); delete the old BrazilianEngines folder
-first so no stale files or ModuleManager cache hide new parts.
+release zip into your KSP folder (the zip contains
+GameData/BrazilianEngines); delete the old GameData/BrazilianEngines
+folder first so no stale files or ModuleManager cache hide new parts.
 
 ## Dependencies and game modes
 
@@ -89,6 +102,13 @@ Hard dependency: **ModuleManager** (applies the patches for each mode).
   model). Without ModuleManager there is no patch and pure stock uses
   the real-scale values, disproportionate and without plume/sound —
   install ModuleManager for the balanced stock mode.
+
+Solid thrust curves are part of the RSS + RO + RP-1 configuration:
+RealFuels activates them through `curveResource`. In stock mode they
+stay inactive by design (no `useThrustCurve`), so stock thrust is the
+flat StockBalance value. The refined neutral curve has a short
+ignition ramp, a near-flat plateau and a gradual tail-off, with its
+integral normalized to 1.000 (see SOURCES.md for the keys).
 
 Plume matrix by installation (Tier 2, 2026-12-17):
 
@@ -113,7 +133,7 @@ Optional compatibility: RSMP (`Compatibility/RSMP/`). Note that RSMP
 **replaces** the hand-tuned ROWaterfall plumes of the 19 covered solid engines with its own plume set (liquid engines and the VLS-1 roll motor keep their ROWaterfall plumes);
 install it only if you prefer the RSMP look.
 
-Compatibility matrix (checked 2026-12-22 against the RP-1 express install and RO/RP-1 dependency lists):
+Compatibility matrix (checked 2026-12-22, Hullcam/RemoteTech/CTT/SCANsat added 2026-12-25 against the RP-1 express install and RO/RP-1 dependency lists):
 
 | Mod | Status |
 |---|---|
@@ -122,10 +142,26 @@ Compatibility matrix (checked 2026-12-22 against the RP-1 express install and RO
 | Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
 | RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
 | BetterRCS (+ BetterRCS RO Config) | Compatible — the VLS-1 RCS nozzles use the engine convention (useZaxis, exhaust +Z), so an explicit patch replaces BetterRCS' generic Y-axis plume with a correctly rotated Waterfall jet, applied LAST so no generic or RO-config regex can re-point it; exactly one plume in stock, stock+BetterRCS, RO and RO+BetterRCS(+RO Config). Thrust and nitrogen feed are unaffected |
-| RealAntennas | Compatible — `Compatibility/RealAntennas.cfg` converts the internal antenna of the 12 command parts (ML-BR/VLM/VLS/Sonda I avionics, Sonda II cone, SARA, SCD, CubeSats) to an omni ModuleRealAntenna (referenceGain 1.5 dBi, declared estimate); without it the stock transmitter stays |
 | FAR / RealHeat / Kerbal Joint Reinforcement / TweakScale | Compatible — no part config needed; fins are ModuleLiftingSurface parts FAR voxelizes from colliders, temperatures are in Kelvin RO ranges, no TweakScale module is added (RP-1 parts are not tweakable) |
 | MechJeb / Principia / Trajectories / Kerbal Engineer | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
+| Hullcam VDS Continued | Compatible — `Compatibility/HullcamVDS.cfg` adds onboard cameras to the Sonda/ML-BR/VLM/VLS avionics and bays, SCD, SARA and CubeSats (guarded on the installed `HullCameraVDS` folder) |
+| RemoteTech | Compatible — `Compatibility/RemoteTech.cfg` converts the internal antenna of the 14 command parts to a passive omni (50 km sounding, 500 km launcher avionics, 2.5 Mm satellite buses; declared estimates) |
+| Community Tech Tree | Compatible — `Compatibility/CommunityTechTree.cfg` places all 73 parts in the stock career tree (sounding kits early, VLM/VLS command bays in specialized command modules, SCD in orbital surveys, SARA in specialized science); RP-1's tree wins when present |
+| SCANsat | Compatible — `Compatibility/SCANsat.cfg` gives SCD and CubeSat 4U a low-res altimetry scanner and SARA a multispectral scanner, with declared balance; gameplay representation, not a claim about the real instruments |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
+
+## Motor data and sources
+
+Motor masses, thrust and burn times are cross-checked against the
+AEB Observatory panel (Painel de Foguetes Suborbitais e Lançadores de
+Satélites) and Palmerio/IAE references. Where the panel values are
+mutually inconsistent (notably S31, and S30/S31 propellant), mean
+thrust and burn time close by total impulse and the divergence is
+documented instead of hidden; unsourced values are labelled as
+estimates in the part descriptions. The panel table as read, the
+method and every documented divergence (S31 dry mass, S23 burn-time
+conflict, S40 liftoff vs mean thrust, L5/L15/L75 liquid data) are in
+`SOURCES.md` in this folder.
 
 ## License
 

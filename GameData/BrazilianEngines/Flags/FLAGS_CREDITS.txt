@@ -13,7 +13,12 @@ Demais flags: programa espacial brasileiro e instituicoes associadas
 Brasileira, OBCubesat), ja existentes no mod.
 
 
+Vasco_da_Gama.png: escudo do Club de Regatas Vasco da Gama, a partir
+do arquivo EscudoDoVascoDaGama.svg.webp enviado pelo Gabs em
+2026-12-25, redimensionado para 256x160 px com fundo transparente.
+
 Institutional logos and emblems (AEB, FAB, DCTA, IAE, INPE, CLA, CLBI,
-CONAE and others) are third-party trademarks of their respective
-institutions. They are included for identification in game only and
-are NOT covered by this mod's MIT license.
+CONAE, Club de Regatas Vasco da Gama and others) are third-party
+trademarks of their respective institutions. They are included for
+identification in game only and are NOT covered by this mod's MIT
+license.
