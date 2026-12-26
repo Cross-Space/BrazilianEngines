@@ -1,6 +1,6 @@
 # BrazilianEngines — Installation Guide
 
-Version 1.4.0. BrazilianEngines runs in two modes; pick the one that
+Version 1.6.0. BrazilianEngines runs in two modes; pick the one that
 matches your installation. **ModuleManager is the only hard dependency**
 in both modes — it applies the patches that switch the mod between them.
 
@@ -40,7 +40,8 @@ career integration.
 - RP-1 (tech tree, entry costs, avionics mass limits)
 - RealFuels and TestFlight (engine configs and reliability)
 - Waterfall + RealPlume (ROWaterfall plumes)
-- RSMP (optional plume compatibility, patches in `Compatibility/RSMP/`)
+- RSMP (optional; on the 19 solid motors it covers, its plume replaces
+  the RO plume — liquids, RCS and tiny roll motors keep theirs)
 
 With Realism Overhaul installed, the stock-balance patch stays inert and
 the parts run at real scale with the RP-1 tech tree, TestFlight data and
@@ -48,7 +49,7 @@ ROWaterfall plumes.
 
 ## Installation steps
 
-1. Download `BrazilianEngines-v1.4.0.zip` from the
+1. Download `BrazilianEngines-1.6.0.zip` from the
    [releases page](https://github.com/Cross-Space/BrazilianEngines/releases)
    (or install via CKAN once the NetKAN entry is live).
 2. Extract it into your KSP folder. The zip contains
@@ -77,8 +78,9 @@ KSP/
 
 ## Localization
 
-Part titles and descriptions are localized in English (`en-us`) and
-Brazilian Portuguese (`pt-br`) and follow your KSP language setting.
+Part titles and descriptions are localized in 9 languages (pt-BR, en-us,
+es-es, fr-fr, de-de, it-it, ru, zh-cn and ja) and follow your KSP
+language setting.
 
 ## Troubleshooting
 

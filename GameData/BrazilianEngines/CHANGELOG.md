@@ -5,15 +5,18 @@ All notable changes to BrazilianEngines will be documented in this file.
 ## v1.6.0
 
 ### Features
+- PSM microgravity platform kit: configurable experiment module (stack up to 5; each module carries microgravity, fluid physics, materials/crystallization and biology experiments to choose from), service/control module with an extra top node for the parachute and staging separation of the aerodynamic cone, motor adapter and recovery parachute with RealChute support, in the dark metallic red finish of the reference photos, with the standard white paint also available on every PSM part and on the VSB-30 fin.
 - Sonda III and Sonda IV sounding kits: stage adapters, avionics, experiment module and stabilizing fins, including the Sonda IV fin roll motor.
-- Overhauled S30, S31 and S33 motors, with external fin nodes on the S30, S40 and S40TM for 4x symmetry.
-- Color variants for the remaining solid motors; liquid engines (L5, L15, L75 and the Arion family) keep only their original color. Painted colors now use one standard tone per color on every part: the darker white, the VLS blue, and the standard red, green and orange.
+- Overhauled S30, S31 and S33 motors, with external fin nodes on the S30, S40 and S40TM for 4x symmetry and on the S31 for the VSB-30 3-fin arrangement (3x symmetry).
+- Color variants for the remaining solid motors; liquid engines (L5, L15, L75 and the Arion family) keep only their original color. Painted colors now use one standard tone per color on every part: the darker white, the VLS blue, and the standard red, green and orange; the standard green (5,82,56) and orange (237,95,2) match the reference photos.
 - Optional Hullcam VDS, RemoteTech, Community Tech Tree and SCANsat support.
 - Staging toggles on decouplers, interstages and fairing bases (ROTanks style).
 - Vasco da Gama shield flag, 47 flags in total.
-- S44 texture variant from a VS-40 flight (blue/white striped scheme), selectable in the editor.
+- S44 texture variant from a VS-40 flight (blue/white striped scheme), selectable in the editor; its stripes keep their own distinct blue (0,64,98), a declared exception to the one-tone-per-color palette.
+- Sonda IV fin restored to its original modeled blue/grey texture as the default variant (declared exception to the one-tone-per-color palette); standard palette variants remain available.
 
 ### Fixes
+- RSMP solid plumes now fully replace the RO plumes on the 19 covered solid motors when RSMP and Waterfall are installed: only those motors' RO plume configs are inverse-guarded (!RSMP|!Waterfall, so a stray RSMP folder without Waterfall cannot leave them plumeless) and the RSMP patches run in the FINAL pass, removing any residual RO Waterfall plume, so exactly one solid plume shows on each of them. Liquid engines, RCS and the tiny roll motors have no RSMP plume and keep their RO plumes untouched.
 - Motor masses, thrust and burn times cross-checked against the AEB Observatory panel table and Palmerio/IAE sources (table, method and divergences documented in SOURCES.md); where panel values conflict, mean thrust and burn close by total impulse and estimates are labelled. L5 burn time is now 90 s.
 - S10-1/S10-2 stage masses corrected to the catalogued 30 kg gross each (dry 15/14 kg, propellant 15/16 kg); burn times close by total impulse (1.2 s / 8 s), documented in SOURCES.md.
 - Refined neutral thrust curves on all main solid motors in RSS/RO/RP-1: short ignition ramp, near-flat plateau and gradual tail-off, integral normalized to 1.000 so mean thrust is preserved; inactive in stock by design.
@@ -23,6 +26,7 @@ All notable changes to BrazilianEngines will be documented in this file.
 - Release zip now contains GameData/BrazilianEngines; extract it into the KSP folder.
 - ModuleSurfaceFX thrust-provider indices corrected for RealFuels (L5, L15, L75, N04, N09, N90, S31).
 - Sonda IV fin roll motor now has its own RealFuels and TestFlight configuration.
+- Editor thumbnails repainted to the standard palette (darker white, VLS blue); legacy BRA-S50 RealFuels modules moved behind a NEEDS[RealFuels] patch so pure stock logs no unknown module; Sonda IV fin roll motor now has a ROWaterfall plume.
 - L75 description corrected to 58.5 bar chamber pressure (ethanol variant); motor descriptions in all 9 languages now state panel values, mean-vs-peak thrust and declared estimates (S20, S23, S30, S31, S40, S43 family, S44, S50, L5, L15, L75).
 
 ### Upgrading from 1.5.2

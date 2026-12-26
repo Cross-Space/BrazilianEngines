@@ -1,6 +1,6 @@
 # BrazilianEngines — Directory Structure
 
-This document describes the repository as it actually is in v1.4.0.
+This document describes the repository as it actually is in v1.6.0.
 The staging tree and the release zip are the canonical package; there is
 no nested `BrazilianEngines/GameData/` folder and no separate
 `Models/`, `FX/` or `Resources/` tree.
@@ -22,16 +22,17 @@ no nested `BrazilianEngines/GameData/` folder and no separate
 ```
 
 Only `GameData/BrazilianEngines/` goes into a player's KSP installation.
-The release zip (`BrazilianEngines-v1.4.0.zip`) contains exactly that
+The release zip (`BrazilianEngines-1.6.0.zip`) contains exactly that
 `GameData/BrazilianEngines/` tree.
 
 ## Installed mod folder
 
 ```
 GameData/BrazilianEngines/
-├── .version                         # KSP-AVC / CKAN version file (1.4.0)
+├── .version                         # KSP-AVC / CKAN version file (1.6.0)
 ├── LICENSE
-├── README.md                        # in-package readme (pt-BR)
+├── README.md                        # in-package readme
+├── SOURCES.md                       # motor data sources and method
 ├── CommNet_Sites.cfg                # RSS CommNet sites (Kopernicus-gated)
 ├── Sites.cfg                        # RSS launch sites (Kopernicus-gated)
 ├── Waterfall_Liquid_Classic.cfg     # ROWaterfall plumes, liquid engines
@@ -39,10 +40,9 @@ GameData/BrazilianEngines/
 ├── Compatibility/
 │   └── RSMP/
 │       └── RSMP_Compatibility.cfg   # optional RSMP plume compatibility
-├── Flags/                           # 46 flags + FLAGS_CREDITS.txt
+├── Flags/                           # 47 flags + FLAGS_CREDITS.txt
 ├── Localization/
-│   ├── en-us.cfg
-│   └── pt-br.cfg
+│   └── 9 languages (pt-BR, en-us, es-es, fr-fr, de-de, it-it, ru, zh-cn, ja)
 ├── Parts/
 │   ├── @thumbs/                     # editor thumbnails
 │   ├── Adapter/                     # ML-BR adapters/skirt, VLM interstage

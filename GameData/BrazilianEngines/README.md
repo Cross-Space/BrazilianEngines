@@ -45,16 +45,24 @@ the Sonda IV kit (avionics/nose cone with two downward nodes,
 experiment module, two-part S40-to-S30 adapter whose lower half
 is the first-stage avionics, and S40 fins with a small roll
 motor at the tip to spin the rocket and stabilize the S30 before
-separation). The S30, S31 and S33 motors were overhauled with
+separation), the PSM microgravity platform kit (configurable
+experiment modules with microgravity, fluid physics,
+materials/crystallization and biology experiments to choose from,
+service/control module with an extra top node for the recovery
+parachute and staging separation of the aerodynamic cone, motor
+adapter and RealChute-supported parachute). The S30, S31 and S33 motors were overhauled with
 new models; all kit parts carry the standard palette color
-variants with the shared painted white by default, and the S30
-keeps its historical variants repainted on the new UV.
+variants with the shared painted white by default (the Sonda IV
+fin keeps its original modeled blue/grey texture by default), and
+the S30 keeps its historical variants repainted on the new UV.
 Historical texture variants for the S30 and S20 (the S40TM VLS-1
 v01/v02 variants await repainting on the new model UV), a hypothetical white
 variant for both S50 motors, an optional blue variant for the VLS-1
 fairing shells and base (S43 booster blue, white remains standard),
 one standardized tone per painted color across parts (darker white,
-VLS blue, standard red/green/orange), segmented convex colliders on hollow
+VLS blue, standard red/green/orange; declared exceptions: the
+Sonda IV fin's original blue/grey and the VS-40 S44 stripes' own
+blue), segmented convex colliders on hollow
 parts, PNG part textures, ROWaterfall plumes per stage, pt-BR/en-us/es-es/fr-fr/de-de/it-it/ru/zh-cn/ja
 localization, 47
 flags (Brazilian space program, Latin American countries and the
@@ -130,8 +138,8 @@ sites), TestFlight (RP-1 reliability) and RealChute (recovery
 parachutes).
 
 Optional compatibility: RSMP (`Compatibility/RSMP/`). Note that RSMP
-**replaces** the hand-tuned ROWaterfall plumes of the 19 covered solid engines with its own plume set (liquid engines and the VLS-1 roll motor keep their ROWaterfall plumes);
-install it only if you prefer the RSMP look.
+**replaces** the hand-tuned ROWaterfall plumes of the 19 covered solid engines with its own plume set (liquid engines and the tiny roll motors keep their ROWaterfall plumes):
+the RO solid plume configs are inverse-guarded with `!RSMP` and the RSMP patches run in the FINAL pass removing any residual RO plume, so exactly one solid plume shows per motor. Install it only if you prefer the RSMP look.
 
 Compatibility matrix (checked 2026-12-22, Hullcam/RemoteTech/CTT/SCANsat added 2026-12-25 against the RP-1 express install and RO/RP-1 dependency lists):
 
@@ -145,8 +153,8 @@ Compatibility matrix (checked 2026-12-22, Hullcam/RemoteTech/CTT/SCANsat added 2
 | FAR / RealHeat / Kerbal Joint Reinforcement / TweakScale | Compatible — no part config needed; fins are ModuleLiftingSurface parts FAR voxelizes from colliders, temperatures are in Kelvin RO ranges, no TweakScale module is added (RP-1 parts are not tweakable) |
 | MechJeb / Principia / Trajectories / Kerbal Engineer | Compatible — no part config needed; fairings use their own stage so MechJeb treats them as fairings |
 | Hullcam VDS Continued | Compatible — `Compatibility/HullcamVDS.cfg` adds onboard cameras to the Sonda/ML-BR/VLM/VLS avionics and bays, SCD, SARA and CubeSats (guarded on the installed `HullCameraVDS` folder) |
-| RemoteTech | Compatible — `Compatibility/RemoteTech.cfg` converts the internal antenna of the 14 command parts to a passive omni (50 km sounding, 500 km launcher avionics, 2.5 Mm satellite buses; declared estimates) |
-| Community Tech Tree | Compatible — `Compatibility/CommunityTechTree.cfg` places all 73 parts in the stock career tree (sounding kits early, VLM/VLS command bays in specialized command modules, SCD in orbital surveys, SARA in specialized science); RP-1's tree wins when present |
+| RemoteTech | Compatible — `Compatibility/RemoteTech.cfg` converts the internal antenna of the 15 command parts to a passive omni (50 km sounding, 500 km launcher avionics, 2.5 Mm satellite buses; declared estimates) |
+| Community Tech Tree | Compatible — `Compatibility/CommunityTechTree.cfg` places all 78 parts in the stock career tree (sounding kits early, VLM/VLS command bays in specialized command modules, SCD in orbital surveys, SARA in specialized science); RP-1's tree wins when present |
 | SCANsat | Compatible — `Compatibility/SCANsat.cfg` gives SCD and CubeSat 4U a low-res altimetry scanner and SARA a multispectral scanner, with declared balance; gameplay representation, not a claim about the real instruments |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
 
