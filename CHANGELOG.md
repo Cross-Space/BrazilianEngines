@@ -15,6 +15,8 @@ All notable changes to BrazilianEngines will be documented in this file.
 - S44 texture variant from a VS-40 flight (blue/white striped scheme), selectable in the editor; its stripes keep their own distinct blue (0,64,98), a declared exception to the one-tone-per-color palette.
 - Sonda IV fin restored to its original modeled blue/grey texture as the default variant (declared exception to the one-tone-per-color palette); standard palette variants remain available.
 
+- Every part now carries a Brazilian nickname in its editor display name (for example S30 “Cavalo de Batalha” and the PSM experiment module “Laboratório Flutuante”) and a short creative opening line in its description, in all 9 languages; part IDs are unchanged, so saved craft and saves are unaffected.
+
 ### Fixes
 - RSMP solid plumes now fully replace the RO plumes on the 19 covered solid motors when RSMP and Waterfall are installed: only those motors' RO plume configs are inverse-guarded (!RSMP|!Waterfall, so a stray RSMP folder without Waterfall cannot leave them plumeless) and the RSMP patches run in the FINAL pass, removing any residual RO Waterfall plume, so exactly one solid plume shows on each of them. Liquid engines, RCS and the tiny roll motors have no RSMP plume and keep their RO plumes untouched.
 - Motor masses, thrust and burn times cross-checked against the AEB Observatory panel table and Palmerio/IAE sources (table, method and divergences documented in SOURCES.md); where panel values conflict, mean thrust and burn close by total impulse and estimates are labelled. L5 burn time is now 90 s.
