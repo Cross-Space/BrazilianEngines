@@ -46,8 +46,9 @@ experiment module, two-part S40-to-S30 adapter whose lower half
 is the first-stage avionics, and S40 fins with a small roll
 motor at the tip to spin the rocket and stabilize the S30 before
 separation), the PSM microgravity platform kit (configurable
-experiment modules with microgravity, fluid physics,
-materials/crystallization and biology experiments to choose from,
+experiment modules with a Kerbalism/RP-1 experiment slot
+(microgravity, fluid physics, materials/crystallization or
+biology, one per module),
 service/control module with an extra top node for the recovery
 parachute and staging separation of the aerodynamic cone, motor
 adapter and RealChute-supported parachute). The S30, S31 and S33 motors were overhauled with
@@ -146,7 +147,7 @@ Compatibility matrix (checked 2026-12-22, Hullcam/RemoteTech/CTT/SCANsat added 2
 | Mod | Status |
 |---|---|
 | RP-1 / Realism Overhaul / RealFuels / TestFlight or TestLite | Compatible — TechTree, EntryCost, avionics mass limits, engine tags, TestFlight/TestLite reliability on all 27 visible engines. Local RP-1/RO configs are overlap-guarded: if the upstream RP-1/RO configs (migrated by PR) are present, the local copies stand down instead of duplicating engine configs, tanks or reliability data |
-| Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, hibernation and SAS level on the avionics, CubeSat, SCD and VLS-1 control-bay command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
+| Kerbalism + ROKerbalism | Compatible — `Compatibility/Kerbalism.cfg` (only applies with Kerbalism installed): SARA, CubeSat and SCD science as timed experiments, the PSM experiment module with a one-slot Kerbalism Configure selector (12 experiments per module (microgravity, fluid physics, materials/crystallization, biology, combustion, protein crystallization, plant growth, heat pipe, alloy solidification, emulsions, radiation dosimetry or component validation), mirroring the RP-1 procedural-avionics experiment slots; without Kerbalism the 12 stock experiments stay available), hibernation and SAS level on the avionics, CubeSat, SCD, PSM control and VLS-1 control-bay command parts. The body-fixed solar panels are stock always-active generators (eclipse not modelled), which Kerbalism supports only partially in background simulation, with a 1000x warp limit on loaded vessels. Fins and the VLS decoupler need no Kerbalism config. No life-support config is needed, no part is crewed, so radiation shielding does not apply. The SARA cold-gas RCS is inactive until its part overhaul |
 | Waterfall + ROWaterfall / SmokeScreen / Kopernicus + RSS | Compatible — hand-tuned plumes, Natal (CLBI) launch site and Latin American and African tracking stations not already in RSS |
 | RealPlume | Partial — no dedicated RealPlume config; RO installs get RealPlume's generic plumes, stock installs get the stock plumes (see plume matrix above) |
 | BetterRCS (+ BetterRCS RO Config) | Compatible — the VLS-1 RCS nozzles use the engine convention (useZaxis, exhaust +Z), so an explicit patch replaces BetterRCS' generic Y-axis plume with a correctly rotated Waterfall jet, applied LAST so no generic or RO-config regex can re-point it; exactly one plume in stock, stock+BetterRCS, RO and RO+BetterRCS(+RO Config). Thrust and nitrogen feed are unaffected |
@@ -156,6 +157,7 @@ Compatibility matrix (checked 2026-12-22, Hullcam/RemoteTech/CTT/SCANsat added 2
 | RemoteTech | Compatible — `Compatibility/RemoteTech.cfg` converts the internal antenna of the 15 command parts to a passive omni (50 km sounding, 500 km launcher avionics, 2.5 Mm satellite buses; declared estimates) |
 | Community Tech Tree | Compatible — `Compatibility/CommunityTechTree.cfg` places all 78 parts in the stock career tree (sounding kits early, VLM/VLS command bays in specialized command modules, SCD in orbital surveys, SARA in specialized science); RP-1's tree wins when present |
 | SCANsat | Compatible — `Compatibility/SCANsat.cfg` gives SCD and CubeSat 4U a low-res altimetry scanner and SARA a multispectral scanner, with declared balance; gameplay representation, not a claim about the real instruments |
+| VAB Organizer (RP-1 configs) | Compatible — `Compatibility/VABOrganizerRP1.cfg`, inert unless VAB Organizer and the VAB Organizer - RP-1 Configs are both installed; sorts all 78 parts into the RP-1 editor subcategories (solids by thrust, thrusters, probes, fairings, interstages, decouplers, returnable science, parachutes) and labels the engines with a Brazil country bulkhead |
 | B9PartSwitch | Not used — texture variants are stock ModulePartVariants, no extra dependency |
 
 ## Motor data and sources
@@ -166,7 +168,7 @@ Satélites) and Palmerio/IAE references. Where the panel values are
 mutually inconsistent (notably S31, and S30/S31 propellant), mean
 thrust and burn time close by total impulse and the divergence is
 documented instead of hidden; unsourced values are labelled as
-estimates in the part descriptions. The panel table as read, the
+estimates in `SOURCES.md` (part descriptions stay lean). The panel table as read, the
 method and every documented divergence (S31 dry mass, S23 burn-time
 conflict, S40 liftoff vs mean thrust, L5/L15/L75 liquid data) are in
 `SOURCES.md` in this folder.

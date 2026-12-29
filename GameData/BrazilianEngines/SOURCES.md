@@ -2,7 +2,7 @@
 
 How the motor numbers in BrazilianEngines were chosen, so every value
 can be checked. Values that could not be sourced are labelled as
-estimates in the part descriptions; nothing below is presented as more
+estimates in this file (part descriptions stay lean); nothing below is presented as more
 certain than it is.
 
 ## Main source: AEB Observatory panel
@@ -68,8 +68,8 @@ The small VLS-1/Sonda IV roll motors keep a flat 1.0 curve.
   tables disagree on burn time: 20 s in one, 10.3 s in the Palmerio
   Sonda III M1 table. At 260 s Isp (declared estimate) the impulse
   closes at about 19 s, which the mod adopts; 10.3 s would need
-  roughly 33 kN mean thrust. The conflict is stated in the part
-  description instead of hidden.
+  roughly 33 kN mean thrust. The conflict is stated here
+  instead of hidden.
 - **S30**: panel propellant (615 kg) and S31 panel propellant
   (877 kg) look swapped against the vehicle masses and Palmerio
   (S31 about 670 kg); the mod keeps 864 kg for the S30 and 650 kg
